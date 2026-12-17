@@ -1,0 +1,42 @@
+#-----------------------------------------------------------
+# Vivado v2024.2 (64-bit)
+# SW Build 5239630 on Fri Nov 08 22:35:27 MST 2024
+# IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+# SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+# Start of session at: Sat May 16 14:41:26 2026
+# Process ID         : 4696
+# Current directory  : C:/project_test_vivado/git/project_2
+# Command line       : vivado.exe -gui_launcher_event rodinguilauncherevent16176 C:\project_test_vivado\git\project_2\hello_world.xpr
+# Log file           : C:/project_test_vivado/git/project_2/vivado.log
+# Journal file       : C:/project_test_vivado/git/project_2\vivado.jou
+# Running On         : DESKTOP-2F8F5S8
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26200
+# Processor Detail   : Intel(R) Core(TM) i7-7700HQ CPU @ 2.80GHz
+# CPU Frequency      : 2808 MHz
+# CPU Physical cores : 4
+# CPU Logical cores  : 8
+# Host memory        : 12764 MB
+# Swap memory        : 4659 MB
+# Total Virtual      : 17423 MB
+# Available Virtual  : 7350 MB
+#-----------------------------------------------------------
+start_gui
+open_project C:/project_test_vivado/git/project_2/hello_world.xpr
+INFO: [Common 17-41] Interrupt caught. Command should exit soon.
+INFO: [Common 17-344] 'open_project' was cancelled
+exit
+INFO: [Common 17-206] Exiting Vivado at Sat May 16 14:41:52 2026...
+-100-Master.xdc'; using path 'C:/Users/fraj/Downloads/Arty-A7-100-Master.xdc' instead.
+Scanning sources...
+Finished scanning sources
+WARNING: [Project 1-312] File not found as 'C:/../../Downloads/Arty-A7-100-Master.xdc'; using path 'C:/Users/fraj/Downloads/Arty-A7-100-Master.xdc' instead.
+WARNING: [Project 1-312] File not found as 'C:/../../Downloads/Arty-A7-100-Master.xdc'; using path 'C:/Users/fraj/Downloads/Arty-A7-100-Master.xdc' instead.
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Users/fraj/Vivado/2024.2/data/ip'.
+INFO: [Project 1-5579] Found utility IPs instantiated in one or more block designs which have equivalent inline hdl with improved performance and reduced diskspace. It is recommended to migrate these utility IPs to inline hdl using the command upgrade_project -migrate_to_inline_hdl. The utility IPs may be deprecated in future releases. More information on inline hdl is available in UG994.
+open_project: Time (s): cpu = 00:00:30 ; elapsed = 00:00:24 . Memory (MB): peak = 1354.785 ; gain = 257.203
+update_compile_order -fileset sources_1
+exit
+INFO: [Common 17-206] Exiting Vivado at Sat May 16 14:42:19 2026...
