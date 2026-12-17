@@ -1,0 +1,21 @@
+# Vivado
+.Xil/
+*.cache/
+*.sim/
+*.jou
+*.str
+
+# Vitis and HLS
+.autopilot/
+.metadata/
+_ide/
+.rigel_lopper/
+.cache/
+
+# Python
+__pycache__/
+.venv/
+
+# Windows
+Thumbs.db
+Desktop.ini
