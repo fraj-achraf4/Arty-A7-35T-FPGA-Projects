@@ -1,0 +1,3 @@
+relativeroot=C:/project_test_vivado/hls_3_final/Classifier
+original_argv=--mode hls --package --config C:\project_test_vivado\hls_3_final\Classifier\hls_config.cfg --work_dir Classifier 
+

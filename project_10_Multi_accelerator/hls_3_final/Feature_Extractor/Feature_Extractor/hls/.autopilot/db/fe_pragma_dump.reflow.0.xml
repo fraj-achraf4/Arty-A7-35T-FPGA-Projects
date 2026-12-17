@@ -1,0 +1,26 @@
+<pragmas>
+<pragma file="" line="0" pragmaType="inline" parentfunction="checkOverflowBaseC" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="get_id_ptr" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="get_dest_ptr" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="checkOverflowBaseC" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="get_user_ptr" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="write" off="0" region="0" recursive="0"/>
+<pragma file="C:/Users/fraj/Vitis/2024.2/common/technology/autopilot\etc/ap_common.h" line="523" pragmaType="inline" parentfunction="ssdm_int<32, false>::ssdm_int(unsigned int)" off="0" region="0" recursive="0"/>
+<pragma file="dotproduct.cpp" line="16" pragmaType="pipeline" parentfunction="dotproduct" off="0" ii="1" rewind="0" style=""/>
+<pragma file="dotproduct.cpp" line="8" pragmaType="interface" parentfunction="dotproduct" mode="axis" port="in" register="1" register_mode="both" name="" depth="-1"/>
+<pragma file="dotproduct.cpp" line="9" pragmaType="interface" parentfunction="dotproduct" mode="axis" port="out" register="1" register_mode="both" name="" depth="-1"/>
+<pragma file="dotproduct.cpp" line="10" pragmaType="interface" parentfunction="dotproduct" mode="s_axilite" port="weights" bundle="" offset="-1" name="" clock="" impl="" register="0"/>
+<pragma file="dotproduct.cpp" line="11" pragmaType="interface" parentfunction="dotproduct" mode="s_axilite" port="N" bundle="" offset="-1" name="" clock="" impl="" register="0"/>
+<pragma file="dotproduct.cpp" line="12" pragmaType="interface" parentfunction="dotproduct" mode="s_axilite" port="" bundle="" offset="-1" name="" clock="" impl="" register="0"/>
+<pragma file="dotproduct.cpp" line="13" pragmaType="array_partition" parentfunction="dotproduct" dim="1" factor="4" mode="cyclic" dynamic="0" variable="weights"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<32, false>::ap_int_base(int)" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="get_keep_ptr" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<1, false>::ap_int_base(int)" off="0" region="0" recursive="0"/>
+<pragma file="C:/Users/fraj/Vitis/2024.2/common/technology/autopilot\etc/ap_common.h" line="523" pragmaType="inline" parentfunction="_ZN8ssdm_intILi1ELb0EEC2EDq1_j" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="get_data_ptr" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="get_strb_ptr" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="get_last_ptr" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_uint<32>::ap_uint(int)" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="read" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_uint<1>::ap_uint(int)" off="0" region="0" recursive="0"/>
+</pragmas>

@@ -1,0 +1,24 @@
+argmax_0:
+- argmax
+- argmax
+axi_dma_0:
+- axi_dma
+- axidma
+axi_ethernetlite_0:
+- axi_ethernetlite
+- emaclite
+axi_timer_0:
+- axi_timer
+- tmrctr
+axi_uartlite_0:
+- axi_uartlite
+- uartlite
+dotproduct_0:
+- dotproduct
+- dotproduct
+microblaze_0_axi_intc:
+- axi_intc
+- intc
+normalize_0:
+- normalize
+- normalize

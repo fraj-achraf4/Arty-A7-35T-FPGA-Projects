@@ -1,0 +1,156 @@
+<ENTRY>
+{
+ "thisFile": "C:/project_test_vivado\\hls_3_final\\Classifier\\Classifier\\Classifier.hlsrun_package_summary",
+ "connectId": "",
+ "serverToken": "",
+ "timestamp": "0"
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_CmdStep",
+ "dateTimestamp": "05/14/26 15:33:20",
+ "timestampMillis": "1778765600942",
+ "buildStep": {
+  "cmdId": "bf52c526-0f55-4b1e-9471-c18df38a56d8",
+  "name": "vitis-run",
+  "logFile": "C:/project_test_vivado\\hls_3_final\\Classifier\\Classifier\\logs\\Classifier.steps.log",
+  "commandLine": "C:/Users/fraj/Vitis/2024.2/bin/unwrapped/win64.o/vitis-run.exe  --mode hls --package --config C:\\project_test_vivado\\hls_3_final\\Classifier\\hls_config.cfg --work_dir Classifier ",
+  "args": [
+   "--mode",
+   "hls",
+   "--package",
+   "--config",
+   "C:\\project_test_vivado\\hls_3_final\\Classifier\\hls_config.cfg",
+   "--work_dir",
+   "Classifier"
+  ],
+  "iniFiles": [],
+  "cwd": "C:\\project_test_vivado\\hls_3_final\\Classifier"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "05/14/26 15:33:20",
+ "timestampMillis": "1778765600942",
+ "status": {
+  "cmdId": "bf52c526-0f55-4b1e-9471-c18df38a56d8",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_FlowMetaData",
+ "dateTimestamp": "05/14/26 15:33:35",
+ "timestampMillis": "1778765615327",
+ "buildSummary": {
+  "hardwarePlatform": "",
+  "hardwareDsa": "",
+  "platformDirectory": "",
+  "runtime": "",
+  "systemConfig": "",
+  "flow": "BF_RUN",
+  "target": "TT_HLS_IP",
+  "kernels": [
+   {
+    "base": {
+     "type": "KERNEL",
+     "name": "argmax",
+     "file": "C:/project_test_vivado\\hls_3_final\\Classifier\\Classifier\\argmax.zip",
+     "reports": [],
+     "uuid": ""
+    },
+    "sources": [
+     "C:/project_test_vivado\\hls_3_final\\Classifier\\argmax.cpp"
+    ],
+    "psSources": [],
+    "cuNames": [],
+    "type": "HLS",
+    "frequency": 0,
+    "freqUnits": ""
+   }
+  ],
+  "toolVersion": "2024.2"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_SubCmdStep",
+ "dateTimestamp": "05/14/26 15:33:35",
+ "timestampMillis": "1778765615330",
+ "buildStep": {
+  "cmdId": "7c751e5a-6a0b-4ed7-a7a3-e24a7eaf23fa",
+  "name": "",
+  "logFile": "C:/project_test_vivado\\hls_3_final\\Classifier\\Classifier\\hls\\hls.log",
+  "commandLine": "",
+  "args": [],
+  "iniFiles": [],
+  "cwd": "C:\\project_test_vivado\\hls_3_final\\Classifier"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "05/14/26 15:33:35",
+ "timestampMillis": "1778765615332",
+ "status": {
+  "cmdId": "7c751e5a-6a0b-4ed7-a7a3-e24a7eaf23fa",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "05/14/26 15:34:08",
+ "timestampMillis": "1778765648182",
+ "status": {
+  "cmdId": "7c751e5a-6a0b-4ed7-a7a3-e24a7eaf23fa",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "05/14/26 15:34:08",
+ "timestampMillis": "1778765648527",
+ "status": {
+  "cmdId": "bf52c526-0f55-4b1e-9471-c18df38a56d8",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "05/14/26 15:34:08",
+ "timestampMillis": "1778765648530",
+ "report": {
+  "path": "",
+  "name": "",
+  "fileType": "HTML",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "05/14/26 15:34:08",
+ "timestampMillis": "1778765648531",
+ "report": {
+  "path": "",
+  "name": "",
+  "fileType": "BINARY_PROTOBUF",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>

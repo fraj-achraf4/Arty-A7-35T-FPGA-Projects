@@ -1,0 +1,156 @@
+<ENTRY>
+{
+ "thisFile": "C:/project_test_vivado\\hls_3_final\\Normalize\\Normalize\\Normalize.hlsrun_package_summary",
+ "connectId": "",
+ "serverToken": "",
+ "timestamp": "0"
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_CmdStep",
+ "dateTimestamp": "05/14/26 15:33:27",
+ "timestampMillis": "1778765607811",
+ "buildStep": {
+  "cmdId": "9bfe6339-8432-47bc-b265-12cfae2076e2",
+  "name": "vitis-run",
+  "logFile": "C:/project_test_vivado\\hls_3_final\\Normalize\\Normalize\\logs\\Normalize.steps.log",
+  "commandLine": "C:/Users/fraj/Vitis/2024.2/bin/unwrapped/win64.o/vitis-run.exe  --mode hls --package --config C:\\project_test_vivado\\hls_3_final\\Normalize\\hls_config.cfg --work_dir Normalize ",
+  "args": [
+   "--mode",
+   "hls",
+   "--package",
+   "--config",
+   "C:\\project_test_vivado\\hls_3_final\\Normalize\\hls_config.cfg",
+   "--work_dir",
+   "Normalize"
+  ],
+  "iniFiles": [],
+  "cwd": "C:\\project_test_vivado\\hls_3_final\\Normalize"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "05/14/26 15:33:27",
+ "timestampMillis": "1778765607812",
+ "status": {
+  "cmdId": "9bfe6339-8432-47bc-b265-12cfae2076e2",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_FlowMetaData",
+ "dateTimestamp": "05/14/26 15:33:40",
+ "timestampMillis": "1778765620640",
+ "buildSummary": {
+  "hardwarePlatform": "",
+  "hardwareDsa": "",
+  "platformDirectory": "",
+  "runtime": "",
+  "systemConfig": "",
+  "flow": "BF_RUN",
+  "target": "TT_HLS_IP",
+  "kernels": [
+   {
+    "base": {
+     "type": "KERNEL",
+     "name": "normalize",
+     "file": "C:/project_test_vivado\\hls_3_final\\Normalize\\Normalize\\normalize.zip",
+     "reports": [],
+     "uuid": ""
+    },
+    "sources": [
+     "C:/project_test_vivado\\hls_3_final\\Normalize\\normalize.cpp"
+    ],
+    "psSources": [],
+    "cuNames": [],
+    "type": "HLS",
+    "frequency": 0,
+    "freqUnits": ""
+   }
+  ],
+  "toolVersion": "2024.2"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_SubCmdStep",
+ "dateTimestamp": "05/14/26 15:33:40",
+ "timestampMillis": "1778765620642",
+ "buildStep": {
+  "cmdId": "cbb27b81-9323-4686-a680-6167dc723813",
+  "name": "",
+  "logFile": "C:/project_test_vivado\\hls_3_final\\Normalize\\Normalize\\hls\\hls.log",
+  "commandLine": "",
+  "args": [],
+  "iniFiles": [],
+  "cwd": "C:\\project_test_vivado\\hls_3_final\\Normalize"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "05/14/26 15:33:40",
+ "timestampMillis": "1778765620643",
+ "status": {
+  "cmdId": "cbb27b81-9323-4686-a680-6167dc723813",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "05/14/26 15:34:10",
+ "timestampMillis": "1778765650043",
+ "status": {
+  "cmdId": "cbb27b81-9323-4686-a680-6167dc723813",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "05/14/26 15:34:10",
+ "timestampMillis": "1778765650290",
+ "status": {
+  "cmdId": "9bfe6339-8432-47bc-b265-12cfae2076e2",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "05/14/26 15:34:10",
+ "timestampMillis": "1778765650291",
+ "report": {
+  "path": "",
+  "name": "",
+  "fileType": "HTML",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "05/14/26 15:34:10",
+ "timestampMillis": "1778765650292",
+ "report": {
+  "path": "",
+  "name": "",
+  "fileType": "BINARY_PROTOBUF",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>

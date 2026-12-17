@@ -1,0 +1,245 @@
+<ENTRY>
+{
+ "thisFile": "C:/project_test_vivado\\hls_3_final\\Feature_Extractor\\Feature_Extractor\\Feature_Extractor.hlscompile_summary",
+ "connectId": "",
+ "serverToken": "",
+ "timestamp": "0"
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_CmdStep",
+ "dateTimestamp": "05/14/26 15:32:02",
+ "timestampMillis": "1778765522898",
+ "buildStep": {
+  "cmdId": "9848c29f-4fce-4e67-ad77-ac1ba4f03b58",
+  "name": "v++",
+  "logFile": "C:/project_test_vivado\\hls_3_final\\Feature_Extractor\\Feature_Extractor\\logs\\Feature_Extractor.steps.log",
+  "commandLine": "C:/Users/fraj/Vitis/2024.2/bin/unwrapped/win64.o/v++.exe  -c --mode hls --config C:\\project_test_vivado\\hls_3_final\\Feature_Extractor\\hls_config.cfg --work_dir Feature_Extractor ",
+  "args": [
+   "-c",
+   "--mode",
+   "hls",
+   "--config",
+   "C:\\project_test_vivado\\hls_3_final\\Feature_Extractor\\hls_config.cfg",
+   "--work_dir",
+   "Feature_Extractor"
+  ],
+  "iniFiles": [
+   {
+    "path": "C:/project_test_vivado\\hls_3_final\\Feature_Extractor\\hls_config.cfg",
+    "content": "part=xc7a100ticsg324-1L\n\n[hls]\nflow_target=vivado\npackage.output.format=ip_catalog\npackage.output.syn=false\nclock=100mhz\nsyn.file=dotproduct.cpp\nsyn.top=dotproduct"
+   }
+  ],
+  "cwd": "C:\\project_test_vivado\\hls_3_final\\Feature_Extractor"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "05/14/26 15:32:02",
+ "timestampMillis": "1778765522899",
+ "status": {
+  "cmdId": "9848c29f-4fce-4e67-ad77-ac1ba4f03b58",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_FlowMetaData",
+ "dateTimestamp": "05/14/26 15:32:19",
+ "timestampMillis": "1778765539291",
+ "buildSummary": {
+  "hardwarePlatform": "",
+  "hardwareDsa": "",
+  "platformDirectory": "",
+  "runtime": "",
+  "systemConfig": "",
+  "flow": "BF_COMPILE",
+  "target": "TT_HW",
+  "kernels": [
+   {
+    "base": {
+     "type": "KERNEL",
+     "name": "dotproduct",
+     "file": "",
+     "reports": [],
+     "uuid": ""
+    },
+    "sources": [
+     "C:/project_test_vivado\\hls_3_final\\Feature_Extractor\\dotproduct.cpp"
+    ],
+    "psSources": [],
+    "cuNames": [],
+    "type": "HLS",
+    "frequency": 0,
+    "freqUnits": ""
+   }
+  ],
+  "toolVersion": "2024.2"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_SubCmdStep",
+ "dateTimestamp": "05/14/26 15:32:19",
+ "timestampMillis": "1778765539300",
+ "buildStep": {
+  "cmdId": "0307519b-784f-428e-94fd-162d06bba692",
+  "name": "",
+  "logFile": "C:/project_test_vivado\\hls_3_final\\Feature_Extractor\\Feature_Extractor\\hls\\hls.log",
+  "commandLine": "",
+  "args": [],
+  "iniFiles": [],
+  "cwd": "C:\\project_test_vivado\\hls_3_final\\Feature_Extractor"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "05/14/26 15:32:19",
+ "timestampMillis": "1778765539301",
+ "status": {
+  "cmdId": "0307519b-784f-428e-94fd-162d06bba692",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "05/14/26 15:32:19",
+ "timestampMillis": "1778765539301",
+ "report": {
+  "path": "C:/project_test_vivado\\hls_3_final\\Feature_Extractor\\Feature_Extractor\\hls\\hls_data.json",
+  "name": "",
+  "fileType": "JSON",
+  "reportType": "HLS_SYNTHESIS",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "05/14/26 15:32:19",
+ "timestampMillis": "1778765539302",
+ "report": {
+  "path": "C:/project_test_vivado\\hls_3_final\\Feature_Extractor\\Feature_Extractor\\hls\\syn\\report\\csynth.rpt",
+  "name": "",
+  "fileType": "TEXT",
+  "reportType": "HLS_SYNTHESIS",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "05/14/26 15:32:19",
+ "timestampMillis": "1778765539303",
+ "report": {
+  "path": "C:/project_test_vivado\\hls_3_final\\Feature_Extractor\\Feature_Extractor\\hls\\syn\\report\\csynth.xml",
+  "name": "",
+  "fileType": "XML",
+  "reportType": "HLS_SYNTHESIS",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "05/14/26 15:32:54",
+ "timestampMillis": "1778765574506",
+ "report": {
+  "path": "C:/project_test_vivado\\hls_3_final\\Feature_Extractor\\Feature_Extractor\\hls",
+  "name": "",
+  "fileType": "DIR",
+  "reportType": "HLS_DATAFLOW",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "05/14/26 15:32:54",
+ "timestampMillis": "1778765574508",
+ "report": {
+  "path": "C:/project_test_vivado\\hls_3_final\\Feature_Extractor\\Feature_Extractor\\hls",
+  "name": "",
+  "fileType": "DIR",
+  "reportType": "HLS_FUNCTION_CALL_GRAPH",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "05/14/26 15:32:54",
+ "timestampMillis": "1778765574509",
+ "report": {
+  "path": "C:/project_test_vivado\\hls_3_final\\Feature_Extractor\\Feature_Extractor\\hls",
+  "name": "",
+  "fileType": "DIR",
+  "reportType": "HLS_SCHEDULE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "05/14/26 15:32:54",
+ "timestampMillis": "1778765574510",
+ "status": {
+  "cmdId": "0307519b-784f-428e-94fd-162d06bba692",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "05/14/26 15:32:54",
+ "timestampMillis": "1778765574875",
+ "status": {
+  "cmdId": "9848c29f-4fce-4e67-ad77-ac1ba4f03b58",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "05/14/26 15:32:54",
+ "timestampMillis": "1778765574917",
+ "report": {
+  "path": "C:/project_test_vivado\\hls_3_final\\Feature_Extractor\\Feature_Extractor\\reports\\v++_compile_Feature_Extractor_guidance.html",
+  "name": "",
+  "fileType": "HTML",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "05/14/26 15:32:54",
+ "timestampMillis": "1778765574918",
+ "report": {
+  "path": "C:/project_test_vivado\\hls_3_final\\Feature_Extractor\\Feature_Extractor\\reports\\.db\\v++_compile_Feature_Extractor_guidance.pb3",
+  "name": "",
+  "fileType": "BINARY_PROTOBUF",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>

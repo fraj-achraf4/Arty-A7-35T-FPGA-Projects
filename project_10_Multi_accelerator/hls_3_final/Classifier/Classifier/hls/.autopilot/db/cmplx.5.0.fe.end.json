@@ -1,0 +1,32 @@
+{
+    "1": {
+        "name": "argmax_Pipeline_VITIS_LOOP_13_1",
+        "file": "argmax.cpp",
+        "fileloc": "11",
+        "instructions": "45",
+        "total_instructions": "45",
+        "calls": "",
+        "basicblocks": "4",
+        "loads": {
+            "L": "4"
+        },
+        "stores": {
+            "L": "6"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "0": {
+        "name": "argmax",
+        "file": "argmax.cpp",
+        "fileloc": "6",
+        "instructions": "23",
+        "total_instructions": "68",
+        "calls": "1",
+        "basicblocks": "1",
+        "loads": {
+            "L": "1"
+        }
+    }
+}

@@ -1,0 +1,15 @@
+[
+  {
+    "directory": "C:\\project_test_vivado\\git\\project_10_Multi_accelerator\\hls_3_final\\Feature_Extractor",
+    "arguments": [
+      "C:\\Users\\fraj\\Vitis\\2024.2\\vcxx\\libexec\\clang++.exe",
+      "--sysroot=C:\\Users\\fraj\\Vitis\\2024.2\\tps\\mingw\\10.0.0\\win64.o\\nt",
+      "-fhls",
+      "-hls-syn-headers-dir=C:\\Users\\fraj\\Vitis\\2024.2\\common\\technology\\autopilot",
+      "-fhlstoplevel=dotproduct",
+      "-c",
+      "C:\\project_test_vivado\\git\\project_10_Multi_accelerator\\hls_3_final\\Feature_Extractor\\dotproduct.cpp"
+    ],
+    "file": "C:\\project_test_vivado\\git\\project_10_Multi_accelerator\\hls_3_final\\Feature_Extractor\\dotproduct.cpp"
+  }
+]

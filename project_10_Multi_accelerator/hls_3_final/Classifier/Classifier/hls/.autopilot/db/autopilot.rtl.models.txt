@@ -1,0 +1,13 @@
+argmax_fcmp_32ns_32ns_1_2_no_dsp_1
+argmax_flow_control_loop_pipe_sequential_init
+argmax_control_s_axi
+argmax_regslice_both
+argmax_regslice_both
+argmax_regslice_both
+argmax_regslice_both
+argmax_regslice_both
+argmax_regslice_both
+argmax_regslice_both
+argmax_regslice_both
+argmax_Pipeline_VITIS_LOOP_13_1
+argmax

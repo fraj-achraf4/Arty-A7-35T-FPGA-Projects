@@ -1,0 +1,49 @@
+---
+MainSourceFile:  'C:/project_test_vivado/hls_3_final/Feature_Extractor/Feature_Extractor/hls/.autopilot/db/dotproduct.pp.0.cpp'
+Diagnostics:     
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_676_1:  '
+    FileOffset:      676
+    FilePath:        'C:\Users\fraj\Vitis\2024.2\common\technology\autopilot\etc\ap_int_ref.h'
+    Replacements:    
+      - FilePath:        'C:\project_test_vivado\hls_3_final\Feature_Extractor\Feature_Extractor\hls\.autopilot\db\dotproduct.pp.0.cpp'
+        Offset:          280247
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_676_1: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_690_1:  '
+    FileOffset:      690
+    FilePath:        'C:\Users\fraj\Vitis\2024.2\common\technology\autopilot\etc\ap_int_ref.h'
+    Replacements:    
+      - FilePath:        'C:\project_test_vivado\hls_3_final\Feature_Extractor\Feature_Extractor\hls\.autopilot\db\dotproduct.pp.0.cpp'
+        Offset:          280713
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_690_1: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_704_1:  '
+    FileOffset:      704
+    FilePath:        'C:\Users\fraj\Vitis\2024.2\common\technology\autopilot\etc\ap_int_ref.h'
+    Replacements:    
+      - FilePath:        'C:\project_test_vivado\hls_3_final\Feature_Extractor\Feature_Extractor\hls\.autopilot\db\dotproduct.pp.0.cpp'
+        Offset:          281180
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_704_1: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_1248_1:  '
+    FileOffset:      1248
+    FilePath:        'C:\Users\fraj\Vitis\2024.2\common\technology\autopilot\etc\ap_fixed_base.h'
+    Replacements:    
+      - FilePath:        'C:\project_test_vivado\hls_3_final\Feature_Extractor\Feature_Extractor\hls\.autopilot\db\dotproduct.pp.0.cpp'
+        Offset:          564673
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_1248_1: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_15_1:  '
+    FileOffset:      15
+    FilePath:        dotproduct.cpp
+    Replacements:    
+      - FilePath:        'C:\project_test_vivado\hls_3_final\Feature_Extractor\Feature_Extractor\hls\.autopilot\db\dotproduct.pp.0.cpp'
+        Offset:          1057497
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_15_1: '
+...

@@ -1,0 +1,173 @@
+
+
+================================================================
+== Vitis HLS Report for 'dotproduct'
+================================================================
+* Date:           Thu May 14 15:32:50 2026
+
+* Version:        2024.2 (Build 5238294 on Nov  8 2024)
+* Project:        Feature_Extractor
+* Solution:       hls (Vivado IP Flow Target)
+* Product family: artix7
+* Target device:  xc7a100ti-csg324-1L
+
+
+================================================================
+== Performance Estimates
+================================================================
++ Timing: 
+    * Summary: 
+    +--------+----------+----------+------------+
+    |  Clock |  Target  | Estimated| Uncertainty|
+    +--------+----------+----------+------------+
+    |ap_clk  |  10.00 ns|  7.147 ns|     2.70 ns|
+    +--------+----------+----------+------------+
+
++ Latency: 
+    * Summary: 
+    +---------+---------+----------+----------+-----+-----+---------+
+    |  Latency (cycles) |  Latency (absolute) |  Interval | Pipeline|
+    |   min   |   max   |    min   |    max   | min | max |   Type  |
+    +---------+---------+----------+----------+-----+-----+---------+
+    |        ?|        ?|         ?|         ?|    ?|    ?|       no|
+    +---------+---------+----------+----------+-----+-----+---------+
+
+    + Detail: 
+        * Instance: 
+        +-----------------------------------------------+-------------------------------------+---------+---------+----------+----------+-----+-----+------------------------------------------------+
+        |                                               |                                     |  Latency (cycles) |  Latency (absolute) |  Interval |                    Pipeline                    |
+        |                    Instance                   |                Module               |   min   |   max   |    min   |    max   | min | max |                      Type                      |
+        +-----------------------------------------------+-------------------------------------+---------+---------+----------+----------+-----+-----+------------------------------------------------+
+        |grp_dotproduct_Pipeline_VITIS_LOOP_15_1_fu_90  |dotproduct_Pipeline_VITIS_LOOP_15_1  |        ?|        ?|         ?|         ?|    0|    0|  loop auto-rewind stp (delay=0 clock cycles(s))|
+        +-----------------------------------------------+-------------------------------------+---------+---------+----------+----------+-----+-----+------------------------------------------------+
+
+        * Loop: 
+        N/A
+
+
+
+================================================================
+== Utilization Estimates
+================================================================
+* Summary: 
++-----------------+---------+-----+--------+-------+-----+
+|       Name      | BRAM_18K| DSP |   FF   |  LUT  | URAM|
++-----------------+---------+-----+--------+-------+-----+
+|DSP              |        -|    -|       -|      -|    -|
+|Expression       |        -|    -|       0|     41|    -|
+|FIFO             |        -|    -|       -|      -|    -|
+|Instance         |        0|    3|    1279|   1247|    -|
+|Memory           |        -|    -|       -|      -|    -|
+|Multiplexer      |        -|    -|       0|     66|    -|
+|Register         |        -|    -|     110|      -|    -|
++-----------------+---------+-----+--------+-------+-----+
+|Total            |        0|    3|    1389|   1354|    0|
++-----------------+---------+-----+--------+-------+-----+
+|Available        |      270|  240|  126800|  63400|    0|
++-----------------+---------+-----+--------+-------+-----+
+|Utilization (%)  |        0|    1|       1|      2|    0|
++-----------------+---------+-----+--------+-------+-----+
+
++ Detail: 
+    * Instance: 
+    +-----------------------------------------------+-------------------------------------+---------+----+-----+-----+-----+
+    |                    Instance                   |                Module               | BRAM_18K| DSP|  FF | LUT | URAM|
+    +-----------------------------------------------+-------------------------------------+---------+----+-----+-----+-----+
+    |control_s_axi_U                                |control_s_axi                        |        0|   0|  650|  416|    0|
+    |grp_dotproduct_Pipeline_VITIS_LOOP_15_1_fu_90  |dotproduct_Pipeline_VITIS_LOOP_15_1  |        0|   3|  629|  831|    0|
+    +-----------------------------------------------+-------------------------------------+---------+----+-----+-----+-----+
+    |Total                                          |                                     |        0|   3| 1279| 1247|    0|
+    +-----------------------------------------------+-------------------------------------+---------+----+-----+-----+-----+
+
+    * DSP: 
+    N/A
+
+    * Memory: 
+    N/A
+
+    * FIFO: 
+    N/A
+
+    * Expression: 
+    +------------------------------------------------------------+----------+----+---+----+------------+------------+
+    |                        Variable Name                       | Operation| DSP| FF| LUT| Bitwidth P0| Bitwidth P1|
+    +------------------------------------------------------------+----------+----+---+----+------------+------------+
+    |sub_fu_120_p2                                               |         +|   0|  0|  39|          32|           2|
+    |grp_dotproduct_Pipeline_VITIS_LOOP_15_1_fu_90_out_r_TREADY  |       and|   0|  0|   2|           1|           1|
+    +------------------------------------------------------------+----------+----+---+----+------------+------------+
+    |Total                                                       |          |   0|  0|  41|          33|           3|
+    +------------------------------------------------------------+----------+----+---+----+------------+------------+
+
+    * Multiplexer: 
+    +--------------------------+----+-----------+-----+-----------+
+    |           Name           | LUT| Input Size| Bits| Total Bits|
+    +--------------------------+----+-----------+-----+-----------+
+    |ap_NS_fsm                 |  21|          5|    1|          5|
+    |in_r_TREADY_int_regslice  |   9|          2|    1|          2|
+    |out_r_TDATA_int_regslice  |   9|          2|   32|         64|
+    |out_r_TKEEP_int_regslice  |   9|          2|    4|          8|
+    |out_r_TLAST_int_regslice  |   9|          2|    1|          2|
+    |out_r_TSTRB_int_regslice  |   9|          2|    4|          8|
+    +--------------------------+----+-----------+-----+-----------+
+    |Total                     |  66|         15|   43|         89|
+    +--------------------------+----+-----------+-----+-----------+
+
+    * Register: 
+    +------------------------------------------------------------+----+----+-----+-----------+
+    |                            Name                            | FF | LUT| Bits| Const Bits|
+    +------------------------------------------------------------+----+----+-----+-----------+
+    |N_read_reg_126                                              |  32|   0|   32|          0|
+    |ap_CS_fsm                                                   |   4|   0|    4|          0|
+    |grp_dotproduct_Pipeline_VITIS_LOOP_15_1_fu_90_ap_start_reg  |   1|   0|    1|          0|
+    |out_r_TDATA_reg                                             |  32|   0|   32|          0|
+    |out_r_TKEEP_reg                                             |   4|   0|    4|          0|
+    |out_r_TLAST_reg                                             |   1|   0|    1|          0|
+    |out_r_TSTRB_reg                                             |   4|   0|    4|          0|
+    |sub_reg_131                                                 |  32|   0|   32|          0|
+    +------------------------------------------------------------+----+----+-----+-----------+
+    |Total                                                       | 110|   0|  110|          0|
+    +------------------------------------------------------------+----+----+-----+-----------+
+
+
+
+================================================================
+== Interface
+================================================================
+* Summary: 
++-----------------------+-----+-----+------------+----------------+--------------+
+|       RTL Ports       | Dir | Bits|  Protocol  |  Source Object |    C Type    |
++-----------------------+-----+-----+------------+----------------+--------------+
+|s_axi_control_AWVALID  |   in|    1|       s_axi|         control|         array|
+|s_axi_control_AWREADY  |  out|    1|       s_axi|         control|         array|
+|s_axi_control_AWADDR   |   in|    9|       s_axi|         control|         array|
+|s_axi_control_WVALID   |   in|    1|       s_axi|         control|         array|
+|s_axi_control_WREADY   |  out|    1|       s_axi|         control|         array|
+|s_axi_control_WDATA    |   in|   32|       s_axi|         control|         array|
+|s_axi_control_WSTRB    |   in|    4|       s_axi|         control|         array|
+|s_axi_control_ARVALID  |   in|    1|       s_axi|         control|         array|
+|s_axi_control_ARREADY  |  out|    1|       s_axi|         control|         array|
+|s_axi_control_ARADDR   |   in|    9|       s_axi|         control|         array|
+|s_axi_control_RVALID   |  out|    1|       s_axi|         control|         array|
+|s_axi_control_RREADY   |   in|    1|       s_axi|         control|         array|
+|s_axi_control_RDATA    |  out|   32|       s_axi|         control|         array|
+|s_axi_control_RRESP    |  out|    2|       s_axi|         control|         array|
+|s_axi_control_BVALID   |  out|    1|       s_axi|         control|         array|
+|s_axi_control_BREADY   |   in|    1|       s_axi|         control|         array|
+|s_axi_control_BRESP    |  out|    2|       s_axi|         control|         array|
+|ap_clk                 |   in|    1|  ap_ctrl_hs|      dotproduct|  return value|
+|ap_rst_n               |   in|    1|  ap_ctrl_hs|      dotproduct|  return value|
+|interrupt              |  out|    1|  ap_ctrl_hs|      dotproduct|  return value|
+|in_r_TDATA             |   in|   32|        axis|   in_r_V_data_V|       pointer|
+|in_r_TVALID            |   in|    1|        axis|   in_r_V_last_V|       pointer|
+|in_r_TREADY            |  out|    1|        axis|   in_r_V_last_V|       pointer|
+|in_r_TLAST             |   in|    1|        axis|   in_r_V_last_V|       pointer|
+|in_r_TKEEP             |   in|    4|        axis|   in_r_V_keep_V|       pointer|
+|in_r_TSTRB             |   in|    4|        axis|   in_r_V_strb_V|       pointer|
+|out_r_TDATA            |  out|   32|        axis|  out_r_V_data_V|       pointer|
+|out_r_TVALID           |  out|    1|        axis|  out_r_V_last_V|       pointer|
+|out_r_TREADY           |   in|    1|        axis|  out_r_V_last_V|       pointer|
+|out_r_TLAST            |  out|    1|        axis|  out_r_V_last_V|       pointer|
+|out_r_TKEEP            |  out|    4|        axis|  out_r_V_keep_V|       pointer|
+|out_r_TSTRB            |  out|    4|        axis|  out_r_V_strb_V|       pointer|
++-----------------------+-----+-----+------------+----------------+--------------+
+

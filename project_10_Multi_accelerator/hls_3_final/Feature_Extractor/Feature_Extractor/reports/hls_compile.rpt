@@ -1,0 +1,141 @@
+
+
+================================================================
+== Synthesis Summary Report of 'dotproduct'
+================================================================
++ General Information: 
+    * Date:           Thu May 14 15:32:51 2026
+    * Version:        2024.2 (Build 5238294 on Nov  8 2024)
+    * Project:        Feature_Extractor
+    * Solution:       hls (Vivado IP Flow Target)
+    * Product family: artix7
+    * Target device:  xc7a100ti-csg324-1L
+    
+
++ Performance & Resource Estimates: 
+    
+    PS: '+' for module; 'o' for loop; '*' for dataflow
+    +----------------------------------------+------+------+---------+--------+----------+---------+------+----------+------+--------+-----------+-----------+-----+
+    |                 Modules                | Issue|      | Latency | Latency| Iteration|         | Trip |          |      |        |           |           |     |
+    |                 & Loops                | Type | Slack| (cycles)|  (ns)  |  Latency | Interval| Count| Pipelined| BRAM |   DSP  |     FF    |    LUT    | URAM|
+    +----------------------------------------+------+------+---------+--------+----------+---------+------+----------+------+--------+-----------+-----------+-----+
+    |+ dotproduct                            |     -|  0.15|        -|       -|         -|        -|     -|        no|     -|  3 (1%)|  1389 (1%)|  1356 (2%)|    -|
+    | + dotproduct_Pipeline_VITIS_LOOP_15_1  |     -|  0.15|        -|       -|         -|        -|     -|        no|     -|  3 (1%)|  629 (~0%)|   833 (1%)|    -|
+    |  o VITIS_LOOP_15_1                     |    II|  7.30|        -|       -|        12|        5|     -|       yes|     -|       -|          -|          -|    -|
+    +----------------------------------------+------+------+---------+--------+----------+---------+------+----------+------+--------+-----------+-----------+-----+
+
+
+================================================================
+== HW Interfaces
+================================================================
+* S_AXILITE Interfaces
++---------------+------------+---------------+--------+----------+
+| Interface     | Data Width | Address Width | Offset | Register |
++---------------+------------+---------------+--------+----------+
+| s_axi_control | 32         | 9             | 64     | 0        |
++---------------+------------+---------------+--------+----------+
+
+* S_AXILITE Registers
++---------------+----------+--------+-------+--------+----------------------------------+----------------------------------------------------------------------+
+| Interface     | Register | Offset | Width | Access | Description                      | Bit Fields                                                           |
++---------------+----------+--------+-------+--------+----------------------------------+----------------------------------------------------------------------+
+| s_axi_control | CTRL     | 0x00   | 32    | RW     | Control signals                  | 0=AP_START 1=AP_DONE 2=AP_IDLE 3=AP_READY 7=AUTO_RESTART 9=INTERRUPT |
+| s_axi_control | GIER     | 0x04   | 32    | RW     | Global Interrupt Enable Register | 0=Enable                                                             |
+| s_axi_control | IP_IER   | 0x08   | 32    | RW     | IP Interrupt Enable Register     | 0=CHAN0_INT_EN 1=CHAN1_INT_EN                                        |
+| s_axi_control | IP_ISR   | 0x0c   | 32    | RW     | IP Interrupt Status Register     | 0=CHAN0_INT_ST 1=CHAN1_INT_ST                                        |
+| s_axi_control | N        | 0x10   | 32    | W      | Data signal of N                 |                                                                      |
++---------------+----------+--------+-------+--------+----------------------------------+----------------------------------------------------------------------+
+
+* AXIS
++-----------+-----------+---------------+-------+-------+-------+--------+-------+--------+
+| Interface | Direction | Register Mode | TDATA | TKEEP | TLAST | TREADY | TSTRB | TVALID |
++-----------+-----------+---------------+-------+-------+-------+--------+-------+--------+
+| in_r      | in        | both          | 32    | 4     | 1     | 1      | 4     | 1      |
+| out_r     | out       | both          | 32    | 4     | 1     | 1      | 4     | 1      |
++-----------+-----------+---------------+-------+-------+-------+--------+-------+--------+
+
+* TOP LEVEL CONTROL
++-----------+------------+-----------+
+| Interface | Type       | Ports     |
++-----------+------------+-----------+
+| ap_clk    | clock      | ap_clk    |
+| ap_rst_n  | reset      | ap_rst_n  |
+| interrupt | interrupt  | interrupt |
+| ap_ctrl   | ap_ctrl_hs |           |
++-----------+------------+-----------+
+
+
+================================================================
+== SW I/O Information
+================================================================
+* Top Function Arguments
++----------+-----------+---------------------------------------------------------+
+| Argument | Direction | Datatype                                                |
++----------+-----------+---------------------------------------------------------+
+| in       | in        | stream<hls::axis<ap_uint<32>, 0, 0, 0, '8', false>, 0>& |
+| out      | out       | stream<hls::axis<ap_uint<32>, 0, 0, 0, '8', false>, 0>& |
+| weights  | in        | float*                                                  |
+| N        | in        | int                                                     |
++----------+-----------+---------------------------------------------------------+
+
+* SW-to-HW Mapping
++----------+---------------+-----------+-----------------------------+
+| Argument | HW Interface  | HW Type   | HW Info                     |
++----------+---------------+-----------+-----------------------------+
+| in       | in_r          | interface |                             |
+| out      | out_r         | interface |                             |
+| weights  | s_axi_control | interface |                             |
+| weights  | s_axi_control | interface |                             |
+| weights  | s_axi_control | interface |                             |
+| weights  | s_axi_control | interface |                             |
+| N        | s_axi_control | register  | name=N offset=0x10 range=32 |
++----------+---------------+-----------+-----------------------------+
+
+
+================================================================
+== Bind Op Report
+================================================================
++----------------------------------------+-----+--------+-----------+-----------+--------------------------+---------+
+| Name                                   | DSP | Pragma | Variable  | Op        | Impl                     | Latency |
++----------------------------------------+-----+--------+-----------+-----------+--------------------------+---------+
+| + dotproduct                           | 3   |        |           |           |                          |         |
+|   sub_fu_120_p2                        |     |        | sub       | add       | fabric                   | 0       |
+|  + dotproduct_Pipeline_VITIS_LOOP_15_1 | 3   |        |           |           |                          |         |
+|    icmp_ln15_fu_230_p2                 |     |        | icmp_ln15 | setlt     | auto                     | 0       |
+|    add_ln15_fu_236_p2                  |     |        | add_ln15  | add       | fabric                   | 0       |
+|    sparsemux_9_2_32_1_1_U3             |     |        | tmp       | sparsemux | compactencoding_dontcare | 0       |
+|    fmul_32ns_32ns_32_4_max_dsp_1_U2    | 3   |        | mul       | fmul      | maxdsp                   | 3       |
+|    fadd_32ns_32ns_32_6_no_dsp_1_U1     |     |        | acc_1     | fadd      | fabric                   | 5       |
+|    icmp_ln20_fu_264_p2                 |     |        | icmp_ln20 | seteq     | auto                     | 0       |
++----------------------------------------+-----+--------+-----------+-----------+--------------------------+---------+
+
+
+================================================================
+== Storage Report
+================================================================
++-------------------+-----------+-----------+------+------+--------+----------+------+---------+------------------+
+| Name              | Usage     | Type      | BRAM | URAM | Pragma | Variable | Impl | Latency | Bitwidth, Depth, |
+|                   |           |           |      |      |        |          |      |         | Banks            |
++-------------------+-----------+-----------+------+------+--------+----------+------+---------+------------------+
+| + dotproduct      |           |           | 0    | 0    |        |          |      |         |                  |
+|   control_s_axi_U | interface | s_axilite |      |      |        |          |      |         |                  |
++-------------------+-----------+-----------+------+------+--------+----------+------+---------+------------------+
+
+
+================================================================
+== Pragma Report
+================================================================
+* Valid Pragma Syntax
++-----------------+----------------------------------+------------------------------------------+
+| Type            | Options                          | Location                                 |
++-----------------+----------------------------------+------------------------------------------+
+| interface       | axis port=in                     | dotproduct.cpp:8 in dotproduct, in       |
+| interface       | axis port=out                    | dotproduct.cpp:9 in dotproduct, out      |
+| interface       | s_axilite port=weights           | dotproduct.cpp:10 in dotproduct, weights |
+| interface       | s_axilite port=N                 | dotproduct.cpp:11 in dotproduct, N       |
+| interface       | s_axilite port=return            | dotproduct.cpp:12 in dotproduct, return  |
+| array_partition | variable=weights cyclic factor=4 | dotproduct.cpp:13 in dotproduct, weights |
+| pipeline        | II=1                             | dotproduct.cpp:16 in dotproduct          |
++-----------------+----------------------------------+------------------------------------------+
+
+

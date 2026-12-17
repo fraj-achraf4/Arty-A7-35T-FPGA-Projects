@@ -1,0 +1,30 @@
+{
+    "1": {
+        "name": "dotproduct_Pipeline_VITIS_LOOP_15_1",
+        "file": "dotproduct.cpp",
+        "fileloc": "14",
+        "instructions": "57",
+        "total_instructions": "57",
+        "calls": "",
+        "basicblocks": "6",
+        "loads": {
+            "L": "2",
+            "T": "4"
+        },
+        "stores": {
+            "L": "4"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "0": {
+        "name": "dotproduct",
+        "file": "dotproduct.cpp",
+        "fileloc": "6",
+        "instructions": "37",
+        "total_instructions": "94",
+        "calls": "1",
+        "basicblocks": "1"
+    }
+}

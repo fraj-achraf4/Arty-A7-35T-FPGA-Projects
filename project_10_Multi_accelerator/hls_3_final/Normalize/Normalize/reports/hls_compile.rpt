@@ -1,0 +1,137 @@
+
+
+================================================================
+== Synthesis Summary Report of 'normalize'
+================================================================
++ General Information: 
+    * Date:           Thu May 14 15:32:49 2026
+    * Version:        2024.2 (Build 5238294 on Nov  8 2024)
+    * Project:        Normalize
+    * Solution:       hls (Vivado IP Flow Target)
+    * Product family: artix7
+    * Target device:  xc7a100ti-csg324-1L
+    
+
++ Performance & Resource Estimates: 
+    
+    PS: '+' for module; 'o' for loop; '*' for dataflow
+    +--------------------+------+------+---------+--------+----------+---------+------+----------+------+---------+-----------+----------+-----+
+    |       Modules      | Issue|      | Latency | Latency| Iteration|         | Trip |          |      |         |           |          |     |
+    |       & Loops      | Type | Slack| (cycles)|  (ns)  |  Latency | Interval| Count| Pipelined| BRAM |   DSP   |     FF    |    LUT   | URAM|
+    +--------------------+------+------+---------+--------+----------+---------+------+----------+------+---------+-----------+----------+-----+
+    |+ normalize         |     -|  0.86|        -|       -|         -|        0|     -|    rewind|     -|  2 (~0%)|  933 (~0%)|  732 (1%)|    -|
+    | o VITIS_LOOP_14_1  |     -|  7.30|        -|       -|        26|        1|     -|       yes|     -|        -|          -|         -|    -|
+    +--------------------+------+------+---------+--------+----------+---------+------+----------+------+---------+-----------+----------+-----+
+
+
+================================================================
+== HW Interfaces
+================================================================
+* S_AXILITE Interfaces
++---------------+------------+---------------+--------+----------+
+| Interface     | Data Width | Address Width | Offset | Register |
++---------------+------------+---------------+--------+----------+
+| s_axi_control | 32         | 6             | 16     | 0        |
++---------------+------------+---------------+--------+----------+
+
+* S_AXILITE Registers
++---------------+----------+--------+-------+--------+----------------------------------+----------------------------------------------------------------------+
+| Interface     | Register | Offset | Width | Access | Description                      | Bit Fields                                                           |
++---------------+----------+--------+-------+--------+----------------------------------+----------------------------------------------------------------------+
+| s_axi_control | CTRL     | 0x00   | 32    | RW     | Control signals                  | 0=AP_START 1=AP_DONE 2=AP_IDLE 3=AP_READY 7=AUTO_RESTART 9=INTERRUPT |
+| s_axi_control | GIER     | 0x04   | 32    | RW     | Global Interrupt Enable Register | 0=Enable                                                             |
+| s_axi_control | IP_IER   | 0x08   | 32    | RW     | IP Interrupt Enable Register     | 0=CHAN0_INT_EN 1=CHAN1_INT_EN                                        |
+| s_axi_control | IP_ISR   | 0x0c   | 32    | RW     | IP Interrupt Status Register     | 0=CHAN0_INT_ST 1=CHAN1_INT_ST                                        |
+| s_axi_control | N        | 0x10   | 32    | W      | Data signal of N                 |                                                                      |
+| s_axi_control | mean     | 0x18   | 32    | W      | Data signal of mean              |                                                                      |
+| s_axi_control | std_dev  | 0x20   | 32    | W      | Data signal of std_dev           |                                                                      |
++---------------+----------+--------+-------+--------+----------------------------------+----------------------------------------------------------------------+
+
+* AXIS
++-----------+-----------+---------------+-------+-------+-------+--------+-------+--------+
+| Interface | Direction | Register Mode | TDATA | TKEEP | TLAST | TREADY | TSTRB | TVALID |
++-----------+-----------+---------------+-------+-------+-------+--------+-------+--------+
+| in_r      | in        | both          | 32    | 4     | 1     | 1      | 4     | 1      |
+| out_r     | out       | both          | 32    | 4     | 1     | 1      | 4     | 1      |
++-----------+-----------+---------------+-------+-------+-------+--------+-------+--------+
+
+* TOP LEVEL CONTROL
++-----------+------------+-----------+
+| Interface | Type       | Ports     |
++-----------+------------+-----------+
+| ap_clk    | clock      | ap_clk    |
+| ap_rst_n  | reset      | ap_rst_n  |
+| interrupt | interrupt  | interrupt |
+| ap_ctrl   | ap_ctrl_hs |           |
++-----------+------------+-----------+
+
+
+================================================================
+== SW I/O Information
+================================================================
+* Top Function Arguments
++----------+-----------+---------------------------------------------------------+
+| Argument | Direction | Datatype                                                |
++----------+-----------+---------------------------------------------------------+
+| in       | in        | stream<hls::axis<ap_uint<32>, 0, 0, 0, '8', false>, 0>& |
+| out      | out       | stream<hls::axis<ap_uint<32>, 0, 0, 0, '8', false>, 0>& |
+| N        | in        | int                                                     |
+| mean     | in        | float                                                   |
+| std_dev  | in        | float                                                   |
++----------+-----------+---------------------------------------------------------+
+
+* SW-to-HW Mapping
++----------+---------------+-----------+-----------------------------------+
+| Argument | HW Interface  | HW Type   | HW Info                           |
++----------+---------------+-----------+-----------------------------------+
+| in       | in_r          | interface |                                   |
+| out      | out_r         | interface |                                   |
+| N        | s_axi_control | register  | name=N offset=0x10 range=32       |
+| mean     | s_axi_control | register  | name=mean offset=0x18 range=32    |
+| std_dev  | s_axi_control | register  | name=std_dev offset=0x20 range=32 |
++----------+---------------+-----------+-----------------------------------+
+
+
+================================================================
+== Bind Op Report
+================================================================
++-------------------------------------+-----+--------+-----------+-------+---------+---------+
+| Name                                | DSP | Pragma | Variable  | Op    | Impl    | Latency |
++-------------------------------------+-----+--------+-----------+-------+---------+---------+
+| + normalize                         | 2   |        |           |       |         |         |
+|   icmp_ln14_fu_150_p2               |     |        | icmp_ln14 | setlt | auto    | 0       |
+|   add_ln14_fu_156_p2                |     |        | add_ln14  | add   | fabric  | 0       |
+|   fsub_32ns_32ns_32_7_full_dsp_1_U1 | 2   |        | sub       | fsub  | fulldsp | 6       |
+|   fdiv_32ns_32ns_32_16_no_dsp_1_U2  |     |        | norm      | fdiv  | fabric  | 15      |
++-------------------------------------+-----+--------+-----------+-------+---------+---------+
+
+
+================================================================
+== Storage Report
+================================================================
++-------------------+-----------+-----------+------+------+--------+----------+------+---------+------------------+
+| Name              | Usage     | Type      | BRAM | URAM | Pragma | Variable | Impl | Latency | Bitwidth, Depth, |
+|                   |           |           |      |      |        |          |      |         | Banks            |
++-------------------+-----------+-----------+------+------+--------+----------+------+---------+------------------+
+| + normalize       |           |           | 0    | 0    |        |          |      |         |                  |
+|   control_s_axi_U | interface | s_axilite |      |      |        |          |      |         |                  |
++-------------------+-----------+-----------+------+------+--------+----------+------+---------+------------------+
+
+
+================================================================
+== Pragma Report
+================================================================
+* Valid Pragma Syntax
++-----------+------------------------+----------------------------------------+
+| Type      | Options                | Location                               |
++-----------+------------------------+----------------------------------------+
+| interface | axis port=in           | normalize.cpp:8 in normalize, in       |
+| interface | axis port=out          | normalize.cpp:9 in normalize, out      |
+| interface | s_axilite port=N       | normalize.cpp:10 in normalize, N       |
+| interface | s_axilite port=mean    | normalize.cpp:11 in normalize, mean    |
+| interface | s_axilite port=std_dev | normalize.cpp:12 in normalize, std_dev |
+| interface | s_axilite port=return  | normalize.cpp:13 in normalize, return  |
+| pipeline  | II=1                   | normalize.cpp:15 in normalize          |
++-----------+------------------------+----------------------------------------+
+
+

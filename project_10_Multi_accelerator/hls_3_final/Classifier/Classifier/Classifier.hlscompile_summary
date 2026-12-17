@@ -1,0 +1,245 @@
+<ENTRY>
+{
+ "thisFile": "C:/project_test_vivado\\hls_3_final\\Classifier\\Classifier\\Classifier.hlscompile_summary",
+ "connectId": "",
+ "serverToken": "",
+ "timestamp": "0"
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_CmdStep",
+ "dateTimestamp": "05/14/26 15:32:04",
+ "timestampMillis": "1778765524832",
+ "buildStep": {
+  "cmdId": "459ae7cb-335e-4dc4-bdd7-d5a8ad32814e",
+  "name": "v++",
+  "logFile": "C:/project_test_vivado\\hls_3_final\\Classifier\\Classifier\\logs\\Classifier.steps.log",
+  "commandLine": "C:/Users/fraj/Vitis/2024.2/bin/unwrapped/win64.o/v++.exe  -c --mode hls --config C:\\project_test_vivado\\hls_3_final\\Classifier\\hls_config.cfg --work_dir Classifier ",
+  "args": [
+   "-c",
+   "--mode",
+   "hls",
+   "--config",
+   "C:\\project_test_vivado\\hls_3_final\\Classifier\\hls_config.cfg",
+   "--work_dir",
+   "Classifier"
+  ],
+  "iniFiles": [
+   {
+    "path": "C:/project_test_vivado\\hls_3_final\\Classifier\\hls_config.cfg",
+    "content": "part=xc7a100ticsg324-1L\n\n[hls]\nflow_target=vivado\npackage.output.format=ip_catalog\npackage.output.syn=false\nclock=100mhz\ntb.file=classifier.cpp\nsyn.top=argmax\nsyn.file=argmax.cpp"
+   }
+  ],
+  "cwd": "C:\\project_test_vivado\\hls_3_final\\Classifier"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "05/14/26 15:32:04",
+ "timestampMillis": "1778765524833",
+ "status": {
+  "cmdId": "459ae7cb-335e-4dc4-bdd7-d5a8ad32814e",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_FlowMetaData",
+ "dateTimestamp": "05/14/26 15:32:19",
+ "timestampMillis": "1778765539291",
+ "buildSummary": {
+  "hardwarePlatform": "",
+  "hardwareDsa": "",
+  "platformDirectory": "",
+  "runtime": "",
+  "systemConfig": "",
+  "flow": "BF_COMPILE",
+  "target": "TT_HW",
+  "kernels": [
+   {
+    "base": {
+     "type": "KERNEL",
+     "name": "argmax",
+     "file": "",
+     "reports": [],
+     "uuid": ""
+    },
+    "sources": [
+     "C:/project_test_vivado\\hls_3_final\\Classifier\\argmax.cpp"
+    ],
+    "psSources": [],
+    "cuNames": [],
+    "type": "HLS",
+    "frequency": 0,
+    "freqUnits": ""
+   }
+  ],
+  "toolVersion": "2024.2"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_SubCmdStep",
+ "dateTimestamp": "05/14/26 15:32:19",
+ "timestampMillis": "1778765539300",
+ "buildStep": {
+  "cmdId": "c7b51873-bf78-422d-b44e-247651607512",
+  "name": "",
+  "logFile": "C:/project_test_vivado\\hls_3_final\\Classifier\\Classifier\\hls\\hls.log",
+  "commandLine": "",
+  "args": [],
+  "iniFiles": [],
+  "cwd": "C:\\project_test_vivado\\hls_3_final\\Classifier"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "05/14/26 15:32:19",
+ "timestampMillis": "1778765539301",
+ "status": {
+  "cmdId": "c7b51873-bf78-422d-b44e-247651607512",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "05/14/26 15:32:19",
+ "timestampMillis": "1778765539301",
+ "report": {
+  "path": "C:/project_test_vivado\\hls_3_final\\Classifier\\Classifier\\hls\\hls_data.json",
+  "name": "",
+  "fileType": "JSON",
+  "reportType": "HLS_SYNTHESIS",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "05/14/26 15:32:19",
+ "timestampMillis": "1778765539302",
+ "report": {
+  "path": "C:/project_test_vivado\\hls_3_final\\Classifier\\Classifier\\hls\\syn\\report\\csynth.rpt",
+  "name": "",
+  "fileType": "TEXT",
+  "reportType": "HLS_SYNTHESIS",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "05/14/26 15:32:19",
+ "timestampMillis": "1778765539303",
+ "report": {
+  "path": "C:/project_test_vivado\\hls_3_final\\Classifier\\Classifier\\hls\\syn\\report\\csynth.xml",
+  "name": "",
+  "fileType": "XML",
+  "reportType": "HLS_SYNTHESIS",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "05/14/26 15:32:52",
+ "timestampMillis": "1778765572809",
+ "report": {
+  "path": "C:/project_test_vivado\\hls_3_final\\Classifier\\Classifier\\hls",
+  "name": "",
+  "fileType": "DIR",
+  "reportType": "HLS_DATAFLOW",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "05/14/26 15:32:52",
+ "timestampMillis": "1778765572810",
+ "report": {
+  "path": "C:/project_test_vivado\\hls_3_final\\Classifier\\Classifier\\hls",
+  "name": "",
+  "fileType": "DIR",
+  "reportType": "HLS_FUNCTION_CALL_GRAPH",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "05/14/26 15:32:52",
+ "timestampMillis": "1778765572811",
+ "report": {
+  "path": "C:/project_test_vivado\\hls_3_final\\Classifier\\Classifier\\hls",
+  "name": "",
+  "fileType": "DIR",
+  "reportType": "HLS_SCHEDULE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "05/14/26 15:32:52",
+ "timestampMillis": "1778765572812",
+ "status": {
+  "cmdId": "c7b51873-bf78-422d-b44e-247651607512",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "05/14/26 15:32:53",
+ "timestampMillis": "1778765573199",
+ "status": {
+  "cmdId": "459ae7cb-335e-4dc4-bdd7-d5a8ad32814e",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "05/14/26 15:32:53",
+ "timestampMillis": "1778765573319",
+ "report": {
+  "path": "C:/project_test_vivado\\hls_3_final\\Classifier\\Classifier\\reports\\v++_compile_Classifier_guidance.html",
+  "name": "",
+  "fileType": "HTML",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "05/14/26 15:32:53",
+ "timestampMillis": "1778765573323",
+ "report": {
+  "path": "C:/project_test_vivado\\hls_3_final\\Classifier\\Classifier\\reports\\.db\\v++_compile_Classifier_guidance.pb3",
+  "name": "",
+  "fileType": "BINARY_PROTOBUF",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>

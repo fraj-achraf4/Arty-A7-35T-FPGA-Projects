@@ -1,0 +1,3 @@
+relativeroot=C:/project_test_vivado/hls_3_final/Feature_Extractor
+original_argv=--mode hls --package --config C:\project_test_vivado\hls_3_final\Feature_Extractor\hls_config.cfg --work_dir Feature_Extractor 
+
