@@ -1,0 +1,36 @@
+# 2026-05-11T12:34:12.479688500
+import vitis
+
+client = vitis.create_client()
+client.set_workspace(path="vitis_workspace")
+
+platform = client.create_platform_component(name = "platform",hw_design = "$COMPONENT_LOCATION/../../system_wrapper.xsa",os = "standalone",cpu = "microblaze_0",domain_name = "standalone_microblaze_0")
+
+platform = client.get_component(name="platform")
+status = platform.build()
+
+comp = client.create_app_component(name="lwip_echo_server",platform = "$COMPONENT_LOCATION/../platform/export/platform/platform.xpfm",domain = "standalone_microblaze_0",template = "lwip_echo_server")
+
+comp = client.create_app_component(name="lwip_echo_server",platform = "$COMPONENT_LOCATION/../platform/export/platform/platform.xpfm",domain = "standalone_microblaze_0",template = "lwip_echo_server")
+
+domain = platform.get_domain(name="standalone_microblaze_0")
+
+status = domain.set_lib(lib_name="lwip220", path="$COMPONENT_LOCATION/../../../../../../../Vitis/2024.2/data/embeddedsw/ThirdParty/sw_services/lwip220_v1_1")
+
+status = platform.build()
+
+comp = client.create_app_component(name="lwip_echo_server",platform = "$COMPONENT_LOCATION/../platform/export/platform/platform.xpfm",domain = "standalone_microblaze_0",template = "lwip_echo_server")
+
+status = domain.set_config(option = "lib", param = "lwip220_temac_phy_link_speed", value = "CONFIG_LINKSPEED100", lib_name="lwip220")
+
+status = platform.build()
+
+status = platform.build()
+
+comp = client.get_component(name="lwip_echo_server")
+comp.build()
+
+vitis.dispose()
+
+vitis.dispose()
+

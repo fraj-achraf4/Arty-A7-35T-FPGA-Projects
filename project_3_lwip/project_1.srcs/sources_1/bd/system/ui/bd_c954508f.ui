@@ -1,0 +1,70 @@
+{
+   "ActiveEmotionalView":"Default View",
+   "Default View_ScaleFactor":"0.514008",
+   "Default View_TopLeft":"484,62",
+   "ExpandedHierarchyInLayout":"",
+   "guistr":"# # String gsaved with Nlview 7.8.0 2024-04-26 e1825d835c VDI=44 GEI=38 GUI=JA:21.0
+#  -string -flagsOSRD
+preplace port ddr3_sdram -pg 1 -lvl 8 -x 2380 -y 300 -defaultsOSRD
+preplace port eth_mii -pg 1 -lvl 8 -x 2380 -y 710 -defaultsOSRD
+preplace port eth_mdio_mdc -pg 1 -lvl 8 -x 2380 -y 740 -defaultsOSRD
+preplace port usb_uart -pg 1 -lvl 8 -x 2380 -y 880 -defaultsOSRD
+preplace port port-id_ck_rst -pg 1 -lvl 0 -x -10 -y 720 -defaultsOSRD
+preplace port port-id_CLK100MHZ -pg 1 -lvl 0 -x -10 -y 820 -defaultsOSRD
+preplace port port-id_eth_ref_clk -pg 1 -lvl 8 -x 2380 -y 980 -defaultsOSRD
+preplace inst mig_7series_0 -pg 1 -lvl 7 -x 2200 -y 340 -defaultsOSRD
+preplace inst util_ds_buf_0 -pg 1 -lvl 1 -x 130 -y 820 -defaultsOSRD
+preplace inst clk_wiz_0 -pg 1 -lvl 2 -x 360 -y 810 -defaultsOSRD
+preplace inst microblaze_0 -pg 1 -lvl 5 -x 1390 -y 670 -defaultsOSRD
+preplace inst microblaze_0_local_memory -pg 1 -lvl 6 -x 1830 -y 660 -defaultsOSRD
+preplace inst microblaze_0_axi_periph -pg 1 -lvl 6 -x 1830 -y 260 -defaultsOSRD
+preplace inst microblaze_0_axi_intc -pg 1 -lvl 4 -x 1020 -y 650 -defaultsOSRD
+preplace inst microblaze_0_xlconcat -pg 1 -lvl 3 -x 690 -y 1060 -defaultsOSRD
+preplace inst mdm_1 -pg 1 -lvl 4 -x 1020 -y 890 -defaultsOSRD
+preplace inst rst_clk_wiz_0_100M -pg 1 -lvl 3 -x 690 -y 700 -defaultsOSRD
+preplace inst axi_ethernetlite_0 -pg 1 -lvl 7 -x 2200 -y 730 -defaultsOSRD
+preplace inst axi_uartlite_0 -pg 1 -lvl 7 -x 2200 -y 890 -defaultsOSRD
+preplace inst axi_timer_0 -pg 1 -lvl 7 -x 2200 -y 560 -defaultsOSRD
+preplace inst rst_mig_7series_0_81M -pg 1 -lvl 5 -x 1390 -y 440 -defaultsOSRD
+preplace netloc CLK100MHZ_1 1 0 1 NJ 820
+preplace netloc axi_timer_0_interrupt 1 2 6 500 810 NJ 810 NJ 810 NJ 810 NJ 810 2320
+preplace netloc ck_rst_1 1 0 7 NJ 720 260 710 490 800 NJ 800 NJ 800 NJ 800 2020
+preplace netloc clk_wiz_0_clk_out2 1 2 5 460J 830 860J 980 NJ 980 NJ 980 2050
+preplace netloc clk_wiz_0_clk_out3 1 2 6 450J 960 NJ 960 NJ 960 NJ 960 2080J 980 NJ
+preplace netloc clk_wiz_0_locked 1 2 1 480 740n
+preplace netloc mdm_1_debug_sys_rst 1 2 3 520 990 NJ 990 1140
+preplace netloc microblaze_0_Clk 1 2 5 460 600 890 760 1140 570 1670 570 1980
+preplace netloc microblaze_0_intr 1 3 1 880 660n
+preplace netloc mig_7series_0_mmcm_locked 1 4 4 1160 550 NJ 550 2040J 440 2320
+preplace netloc mig_7series_0_ui_clk 1 4 4 1140 560 1680 560 2070J 450 2340
+preplace netloc mig_7series_0_ui_clk_sync_rst 1 4 4 1160 340 1650J 530 2000J 240 2320
+preplace netloc rst_clk_wiz_0_100M_bus_struct_reset 1 3 3 860J 790 NJ 790 1690
+preplace netloc rst_clk_wiz_0_100M_mb_reset 1 3 2 870 780 1160
+preplace netloc rst_clk_wiz_0_100M_peripheral_aresetn 1 3 4 900 770 NJ 770 1660 740 2080
+preplace netloc rst_mig_7series_0_81M_peripheral_aresetn 1 5 2 1690 520 2010J
+preplace netloc util_ds_buf_0_BUFG_O 1 1 6 270 720 470J 820 NJ 820 NJ 820 NJ 820 2060
+preplace netloc axi_ethernetlite_0_ip2intc_irpt 1 2 6 510 970 NJ 970 NJ 970 NJ 970 NJ 970 2330
+preplace netloc axi_ethernetlite_0_MDIO 1 7 1 2340J 730n
+preplace netloc axi_ethernetlite_0_MII 1 7 1 NJ 710
+preplace netloc axi_uartlite_0_UART 1 7 1 NJ 880
+preplace netloc microblaze_0_M_AXI_DC 1 5 1 1630 80n
+preplace netloc microblaze_0_M_AXI_IC 1 5 1 1640 100n
+preplace netloc microblaze_0_axi_dp 1 5 1 1620 60n
+preplace netloc microblaze_0_axi_periph_M01_AXI 1 6 1 1990 240n
+preplace netloc microblaze_0_axi_periph_M02_AXI 1 6 1 2080 260n
+preplace netloc microblaze_0_axi_periph_M03_AXI 1 6 1 2030 280n
+preplace netloc microblaze_0_axi_periph_M04_AXI 1 6 1 N 300
+preplace netloc microblaze_0_debug 1 4 1 1150 660n
+preplace netloc microblaze_0_dlmb_1 1 5 1 N 630
+preplace netloc microblaze_0_ilmb_1 1 5 1 N 650
+preplace netloc microblaze_0_intc_axi 1 3 4 900 540 NJ 540 NJ 540 1970
+preplace netloc microblaze_0_interrupt 1 4 1 1160 640n
+preplace netloc mig_7series_0_DDR3 1 7 1 NJ 300
+levelinfo -pg 1 -10 130 360 690 1020 1390 1830 2200 2380
+pagesize -pg 1 -db -bbox -sgen -140 0 2530 1130
+"
+}
+{
+   "da_axi4_cnt":"9",
+   "da_mb_cnt":"3"
+}

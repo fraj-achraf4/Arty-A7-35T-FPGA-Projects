@@ -1,0 +1,615 @@
+#-----------------------------------------------------------
+# Vivado v2024.2 (64-bit)
+# SW Build 5239630 on Fri Nov 08 22:35:27 MST 2024
+# IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+# SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+# Start of session at: Mon May 11 11:15:56 2026
+# Process ID         : 9336
+# Current directory  : C:/Users/fraj/OneDrive/Desktop/PFE/vivado/project_1
+# Command line       : vivado.exe -gui_launcher_event rodinguilauncherevent12168 C:\Users\fraj\OneDrive\Desktop\PFE\vivado\project_1\project_1.xpr
+# Log file           : C:/Users/fraj/OneDrive/Desktop/PFE/vivado/project_1/vivado.log
+# Journal file       : C:/Users/fraj/OneDrive/Desktop/PFE/vivado/project_1\vivado.jou
+# Running On         : DESKTOP-2F8F5S8
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26200
+# Processor Detail   : Intel(R) Core(TM) i7-7700HQ CPU @ 2.80GHz
+# CPU Frequency      : 2808 MHz
+# CPU Physical cores : 4
+# CPU Logical cores  : 8
+# Host memory        : 12764 MB
+# Swap memory        : 5368 MB
+# Total Virtual      : 18133 MB
+# Available Virtual  : 11032 MB
+#-----------------------------------------------------------
+start_gui
+open_project C:/Users/fraj/OneDrive/Desktop/PFE/vivado/project_1/project_1.xpr
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Users/fraj/Vivado/2024.2/data/ip'.
+INFO: [Project 1-5579] Found utility IPs instantiated in one or more block designs which have equivalent inline hdl with improved performance and reduced diskspace. It is recommended to migrate these utility IPs to inline hdl using the command upgrade_project -migrate_to_inline_hdl. The utility IPs may be deprecated in future releases. More information on inline hdl is available in UG994.
+open_project: Time (s): cpu = 00:00:29 ; elapsed = 00:00:22 . Memory (MB): peak = 1325.207 ; gain = 246.309
+update_compile_order -fileset sources_1
+open_bd_design {C:/Users/fraj/OneDrive/Desktop/PFE/vivado/project_1/project_1.srcs/sources_1/bd/system/system.bd}
+Reading block design file <C:/Users/fraj/OneDrive/Desktop/PFE/vivado/project_1/project_1.srcs/sources_1/bd/system/system.bd>...
+Adding component instance block -- xilinx.com:ip:mig_7series:4.2 - mig_7series_0
+Adding component instance block -- xilinx.com:ip:util_ds_buf:2.2 - util_ds_buf_0
+Adding component instance block -- xilinx.com:ip:clk_wiz:6.0 - clk_wiz_0
+Adding component instance block -- xilinx.com:ip:microblaze:11.0 - microblaze_0
+Adding component instance block -- xilinx.com:ip:lmb_v10:3.0 - dlmb_v10
+Adding component instance block -- xilinx.com:ip:lmb_v10:3.0 - ilmb_v10
+Adding component instance block -- xilinx.com:ip:lmb_bram_if_cntlr:4.0 - dlmb_bram_if_cntlr
+Adding component instance block -- xilinx.com:ip:lmb_bram_if_cntlr:4.0 - ilmb_bram_if_cntlr
+Adding component instance block -- xilinx.com:ip:blk_mem_gen:8.4 - lmb_bram
+Adding component instance block -- xilinx.com:ip:axi_interconnect:2.1 - microblaze_0_axi_periph
+Adding component instance block -- xilinx.com:ip:axi_crossbar:2.1 - xbar
+Adding component instance block -- xilinx.com:ip:axi_protocol_converter:2.1 - auto_pc
+Adding component instance block -- xilinx.com:ip:axi_dwidth_converter:2.1 - auto_us
+Adding component instance block -- xilinx.com:ip:axi_dwidth_converter:2.1 - auto_us
+Adding component instance block -- xilinx.com:ip:axi_dwidth_converter:2.1 - auto_us
+Adding component instance block -- xilinx.com:ip:axi_dwidth_converter:2.1 - auto_ds
+Adding component instance block -- xilinx.com:ip:axi_protocol_converter:2.1 - auto_pc
+Adding component instance block -- xilinx.com:ip:axi_dwidth_converter:2.1 - auto_ds
+Adding component instance block -- xilinx.com:ip:axi_protocol_converter:2.1 - auto_pc
+Adding component instance block -- xilinx.com:ip:axi_dwidth_converter:2.1 - auto_ds
+Adding component instance block -- xilinx.com:ip:axi_protocol_converter:2.1 - auto_pc
+Adding component instance block -- xilinx.com:ip:axi_dwidth_converter:2.1 - auto_ds
+Adding component instance block -- xilinx.com:ip:axi_protocol_converter:2.1 - auto_pc
+Adding component instance block -- xilinx.com:ip:axi_clock_converter:2.1 - auto_cc
+Adding component instance block -- xilinx.com:ip:axi_intc:4.1 - microblaze_0_axi_intc
+Adding component instance block -- xilinx.com:ip:xlconcat:2.1 - microblaze_0_xlconcat
+Adding component instance block -- xilinx.com:ip:mdm:3.2 - mdm_1
+Adding component instance block -- xilinx.com:ip:proc_sys_reset:5.0 - rst_clk_wiz_0_100M
+Adding component instance block -- xilinx.com:ip:axi_ethernetlite:3.0 - axi_ethernetlite_0
+Adding component instance block -- xilinx.com:ip:axi_uartlite:2.0 - axi_uartlite_0
+Adding component instance block -- xilinx.com:ip:axi_timer:2.0 - axi_timer_0
+Adding component instance block -- xilinx.com:ip:proc_sys_reset:5.0 - rst_mig_7series_0_81M
+Successfully read diagram <system> from block design file <C:/Users/fraj/OneDrive/Desktop/PFE/vivado/project_1/project_1.srcs/sources_1/bd/system/system.bd>
+open_bd_design: Time (s): cpu = 00:00:11 ; elapsed = 00:00:12 . Memory (MB): peak = 1480.891 ; gain = 147.832
+INFO: [Vivado 12-8231] Launching Vitis
+INFO: [Vivado 12-417] Running vitis
+INFO: [Vivado 12-8232] Vitis launch initiated. Please check console for any further messages.
+delete_bd_objs [get_bd_nets axi_uartlite_0_interrupt]
+connect_bd_net [get_bd_pins axi_ethernetlite_0/ip2intc_irpt] [get_bd_pins microblaze_0_xlconcat/In1]
+validate_bd_design
+clk_domain: system_CLK100MHZ, clk_domain_1: system_CLK100MHZ, clkDomainValSrc_1: PROPAGATED, clk_domain_ctrl: 0
+clk_domain: system_CLK100MHZ, clk_domain_1: system_CLK100MHZ, clkDomainValSrc_1: PROPAGATED, clk_domain_ctrl: 0
+WARNING: [filemgmt 56-443] The ECC Algorithm string is empty. Setting the Memory Map to default ECC value to ECC_NONE.
+INFO: [xilinx.com:ip:clk_wiz:6.0-1] /clk_wiz_0 clk_wiz propagate
+INFO: [xilinx.com:ip:microblaze:11.0-16] /microblaze_0: Setting D-cache cacheable area base address C_DCACHE_BASEADDR to 0x80000000 and high address C_DCACHE_HIGHADDR to 0x8FFFFFFF.
+INFO: [xilinx.com:ip:microblaze:11.0-16] /microblaze_0: Setting I-cache cacheable area base address C_ICACHE_BASEADDR to 0x80000000 and high address C_ICACHE_HIGHADDR to 0x8FFFFFFF.
+INFO: [xilinx.com:ip:microblaze:11.0-9] /microblaze_0: Setting C_BASE_VECTORS to 0x00000000.
+INFO: [xilinx.com:ip:axi_intc:4.1-1] /microblaze_0_axi_intc: The AXI INTC core has been configured to operate with synchronous clocks.
+validate_bd_design: Time (s): cpu = 00:00:08 ; elapsed = 00:00:09 . Memory (MB): peak = 1594.887 ; gain = 89.430
+make_wrapper -files [get_files C:/Users/fraj/OneDrive/Desktop/PFE/vivado/project_1/project_1.srcs/sources_1/bd/system/system.bd] -top
+INFO: [BD 41-1662] The design 'system.bd' is already validated. Therefore parameter propagation will not be re-run.
+WARNING: [filemgmt 56-443] The ECC Algorithm string is empty. Setting the Memory Map to default ECC value to ECC_NONE.
+WARNING: [filemgmt 56-443] The ECC Algorithm string is empty. Setting the Memory Map to default ECC value to ECC_NONE.
+Wrote  : <C:\Users\fraj\OneDrive\Desktop\PFE\vivado\project_1\project_1.srcs\sources_1\bd\system\system.bd> 
+Wrote  : <C:/Users/fraj/OneDrive/Desktop/PFE/vivado/project_1/project_1.srcs/sources_1/bd/system/ui/bd_c954508f.ui> 
+Verilog Output written to : c:/Users/fraj/OneDrive/Desktop/PFE/vivado/project_1/project_1.gen/sources_1/bd/system/synth/system.v
+Verilog Output written to : c:/Users/fraj/OneDrive/Desktop/PFE/vivado/project_1/project_1.gen/sources_1/bd/system/sim/system.v
+Verilog Output written to : c:/Users/fraj/OneDrive/Desktop/PFE/vivado/project_1/project_1.gen/sources_1/bd/system/hdl/system_wrapper.v
+make_wrapper: Time (s): cpu = 00:00:05 ; elapsed = 00:00:15 . Memory (MB): peak = 1622.148 ; gain = 23.348
+reset_run synth_1
+INFO: [Project 1-1160] Copying file C:/Users/fraj/OneDrive/Desktop/PFE/vivado/project_1/project_1.runs/synth_1/system_wrapper.dcp to C:/Users/fraj/OneDrive/Desktop/PFE/vivado/project_1/project_1.srcs/utils_1/imports/synth_1 and adding it to utils fileset
+launch_runs impl_1 -to_step write_bitstream -jobs 4
+INFO: [BD 41-1662] The design 'system.bd' is already validated. Therefore parameter propagation will not be re-run.
+WARNING: [filemgmt 56-443] The ECC Algorithm string is empty. Setting the Memory Map to default ECC value to ECC_NONE.
+WARNING: [filemgmt 56-443] The ECC Algorithm string is empty. Setting the Memory Map to default ECC value to ECC_NONE.
+Verilog Output written to : c:/Users/fraj/OneDrive/Desktop/PFE/vivado/project_1/project_1.gen/sources_1/bd/system/synth/system.v
+Verilog Output written to : c:/Users/fraj/OneDrive/Desktop/PFE/vivado/project_1/project_1.gen/sources_1/bd/system/sim/system.v
+Verilog Output written to : c:/Users/fraj/OneDrive/Desktop/PFE/vivado/project_1/project_1.gen/sources_1/bd/system/hdl/system_wrapper.v
+INFO: [Device 21-403] Loading part xc7a35ticsg324-1L
+INFO: [BD 41-1029] Generation completed for the IP Integrator block mig_7series_0 .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block microblaze_0_axi_intc .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block microblaze_0_axi_periph/s00_couplers/auto_pc .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block microblaze_0_axi_periph/s00_couplers/auto_us .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block microblaze_0_axi_periph/s01_couplers/auto_us .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block microblaze_0_axi_periph/s02_couplers/auto_us .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block microblaze_0_axi_periph/m00_couplers/auto_ds .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block microblaze_0_axi_periph/m00_couplers/auto_pc .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block microblaze_0_axi_periph/m01_couplers/auto_ds .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block microblaze_0_axi_periph/m01_couplers/auto_pc .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block microblaze_0_axi_periph/m02_couplers/auto_ds .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block microblaze_0_axi_periph/m02_couplers/auto_pc .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block microblaze_0_axi_periph/m03_couplers/auto_ds .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block microblaze_0_axi_periph/m03_couplers/auto_pc .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block microblaze_0_axi_periph/m04_couplers/auto_cc .
+Exporting to file c:/Users/fraj/OneDrive/Desktop/PFE/vivado/project_1/project_1.gen/sources_1/bd/system/hw_handoff/system.hwh
+Generated Hardware Definition File c:/Users/fraj/OneDrive/Desktop/PFE/vivado/project_1/project_1.gen/sources_1/bd/system/synth/system.hwdef
+[Mon May 11 11:54:08 2026] Launched synth_1...
+Run output will be captured here: C:/Users/fraj/OneDrive/Desktop/PFE/vivado/project_1/project_1.runs/synth_1/runme.log
+[Mon May 11 11:54:08 2026] Launched impl_1...
+Run output will be captured here: C:/Users/fraj/OneDrive/Desktop/PFE/vivado/project_1/project_1.runs/impl_1/runme.log
+launch_runs: Time (s): cpu = 00:00:55 ; elapsed = 00:01:02 . Memory (MB): peak = 2080.457 ; gain = 458.309
+open_run impl_1
+Netlist sorting complete. Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.736 . Memory (MB): peak = 2152.758 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 1375 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2024.2
+INFO: [Project 1-570] Preparing netlist for logic optimization
+Read ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.125 . Memory (MB): peak = 2319.418 ; gain = 0.000
+INFO: [Timing 38-478] Restoring timing data from binary archive.
+INFO: [Timing 38-479] Binary timing data restore complete.
+INFO: [Project 1-856] Restoring constraints from binary archive.
+INFO: [Project 1-853] Binary constraint restore complete.
+INFO: [Designutils 20-5722] Start Reading Physical Databases.
+Reading placement.
+Read Netlist Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.033 . Memory (MB): peak = 2936.715 ; gain = 0.000
+Reading placer database...
+Read Device Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.009 . Memory (MB): peak = 2936.715 ; gain = 0.000
+Read PlaceDB: Time (s): cpu = 00:00:02 ; elapsed = 00:00:01 . Memory (MB): peak = 2953.312 ; gain = 16.598
+Read PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2953.312 ; gain = 0.000
+Reading routing.
+Read RouteStorage: Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.631 . Memory (MB): peak = 2961.223 ; gain = 7.910
+Read Physdb Files: Time (s): cpu = 00:00:03 ; elapsed = 00:00:02 . Memory (MB): peak = 2961.223 ; gain = 24.508
+Restored from archive | CPU: 3.000000 secs | Memory: 0.000000 MB |
+Finished XDEF File Restore: Time (s): cpu = 00:00:03 ; elapsed = 00:00:02 . Memory (MB): peak = 2961.223 ; gain = 24.508
+Generating merged BMM file for the design top 'system_wrapper'...
+INFO: [Memdata 28-144] Successfully populated the BRAM INIT strings from the following elf files: c:/Users/fraj/OneDrive/Desktop/PFE/vivado/project_1/project_1.gen/sources_1/bd/system/ip/system_microblaze_0_0/data/mb_bootloop_le.elf 
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.015 . Memory (MB): peak = 2961.223 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 397 instances were transformed.
+  IOBUF => IOBUF (IBUF, OBUFT): 1 instance 
+  IOBUFDS_INTERMDISABLE => IOBUFDS_INTERMDISABLE (IBUFDS_INTERMDISABLE_INT(x2), INV, OBUFTDS(x2)): 2 instances
+  IOBUF_INTERMDISABLE => IOBUF_INTERMDISABLE (IBUF_INTERMDISABLE, OBUFT): 16 instances
+  LUT6_2 => LUT6_2 (LUT5, LUT6): 63 instances
+  OBUFDS => OBUFDS_DUAL_BUF (INV, OBUFDS(x2)): 1 instance 
+  RAM16X1D => RAM32X1D (RAMD32(x2)): 32 instances
+  RAM16X1S => RAM32X1S (RAMS32): 4 instances
+  RAM32M => RAM32M (RAMD32(x6), RAMS32(x2)): 233 instances
+  RAM32X1D => RAM32X1D (RAMD32(x2)): 36 instances
+  SRLC16E => SRL16E: 3 instances
+  SRLC32E => SRL16E: 6 instances
+
+open_run: Time (s): cpu = 00:00:49 ; elapsed = 00:00:29 . Memory (MB): peak = 3322.641 ; gain = 1242.184
+open_report: Time (s): cpu = 00:00:16 ; elapsed = 00:00:12 . Memory (MB): peak = 3504.086 ; gain = 177.789
+WARNING: [Timing 38-436] There are set_bus_skew constraint(s) in this design. Please run report_bus_skew to ensure that bus skew requirements are met.
+write_hw_platform -fixed -include_bit -force -file C:/Users/fraj/OneDrive/Desktop/PFE/vivado/project_1/system_wrapper.xsa
+INFO: [Project 1-1918] Creating Hardware Platform: C:/Users/fraj/OneDrive/Desktop/PFE/vivado/project_1/system_wrapper.xsa ...
+WARNING: [Project 1-645] Board images not set in Hardware Platform.
+INFO: [Project 1-1943] The Hardware Platform can be used for Hardware
+INFO: [Project 1-1941] Successfully created Hardware Platform: C:/Users/fraj/OneDrive/Desktop/PFE/vivado/project_1/system_wrapper.xsa
+INFO: [Hsi 55-2053] elapsed time for repository (C:/Users/fraj/Vivado/2024.2/data/embeddedsw) loading 1 seconds
+write_hw_platform: Time (s): cpu = 00:00:04 ; elapsed = 00:00:06 . Memory (MB): peak = 3880.781 ; gain = 0.000
+INFO: [Vivado 12-8231] Launching Vitis
+INFO: [Vivado 12-417] Running vitis
+INFO: [Vivado 12-8232] Vitis launch initiated. Please check console for any further messages.
+open_bd_design {C:/Users/fraj/OneDrive/Desktop/PFE/vivado/project_1/project_1.srcs/sources_1/bd/system/system.bd}
+regenerate_bd_layout
+close_project
+create_project uart_AXI_Timer_Interrupts C:/Users/fraj/OneDrive/Desktop/PFE/vivado/uart_AXI_Timer_Interrupts -part xc7a35ticsg324-1L
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Users/fraj/Vivado/2024.2/data/ip'.
+set_property board_part digilentinc.com:arty-a7-35:part0:1.1 [current_project]
+create_bd_design "system"
+Wrote  : <C:\Users\fraj\OneDrive\Desktop\PFE\vivado\uart_AXI_Timer_Interrupts\uart_AXI_Timer_Interrupts.srcs\sources_1\bd\system\system.bd> 
+create_bd_design: Time (s): cpu = 00:00:06 ; elapsed = 00:00:07 . Memory (MB): peak = 3880.781 ; gain = 0.000
+update_compile_order -fileset sources_1
+startgroup
+create_bd_cell -type ip -vlnv xilinx.com:ip:mig_7series:4.2 mig_7series_0
+apply_board_connection -board_interface "ddr3_sdram" -ip_intf "mig_7series_0/mig_ddr_interface" -diagram "system" 
+INFO: [BoardInterface 100-3] current_bd_design system
+INFO: [BoardInterface 100-119] set_property CONFIG.BOARD_MIG_PARAM ddr3_sdram [get_bd_cells -quiet /mig_7series_0]
+INFO: [BoardInterface 100-108] create_bd_intf_port -mode Master -vlnv xilinx.com:interface:ddrx_rtl:1.0 ddr3_sdram
+INFO: [BoardInterface 100-109] connect_bd_intf_net /ddr3_sdram /mig_7series_0/DDR3
+INFO: [BoardInterface 100-121] create_bd_port -dir I clk_ref_i -type clk
+WARNING: [BD 5-670] It is required to provide a frequency value for a user created input clock port. Please use the <-freq_hz $freq_val> argument of the create_bd_port command. ie create_bd_port -dir I -type clk -freq_hz 100000000 clkin
+INFO: [BoardInterface 100-122] connect_bd_net /clk_ref_i /mig_7series_0/clk_ref_i
+INFO: [BoardInterface 100-121] create_bd_port -dir I sys_clk_i -type clk
+WARNING: [BD 5-670] It is required to provide a frequency value for a user created input clock port. Please use the <-freq_hz $freq_val> argument of the create_bd_port command. ie create_bd_port -dir I -type clk -freq_hz 100000000 clkin
+INFO: [BoardInterface 100-122] connect_bd_net /sys_clk_i /mig_7series_0/sys_clk_i
+apply_board_connection: Time (s): cpu = 00:00:11 ; elapsed = 00:00:14 . Memory (MB): peak = 3880.781 ; gain = 0.000
+endgroup
+delete_bd_objs [get_bd_nets clk_ref_i_1] [get_bd_ports clk_ref_i]
+delete_bd_objs [get_bd_nets sys_clk_i_1] [get_bd_ports sys_clk_i]
+set_property CONFIG.XML_INPUT_FILE {c:/Users/fraj/OneDrive/Desktop/PFE/vivado/uart_AXI_Timer_Interrupts/uart_AXI_Timer_Interrupts.srcs/sources_1/bd/system/ip/system_mig_7series_0_0/mig_a.prj} [get_bd_cells mig_7series_0]
+INFO: [IP_Flow 19-3484] Absolute path of file 'c:/Users/fraj/OneDrive/Desktop/PFE/vivado/uart_AXI_Timer_Interrupts/uart_AXI_Timer_Interrupts.srcs/sources_1/bd/system/ip/system_mig_7series_0_0/mig_a.prj' provided. It will be converted relative to IP Instance files 'mig_a.prj'
+set_property CONFIG.RESET_BOARD_INTERFACE {Custom} [get_bd_cells mig_7series_0]
+set_property CONFIG.MIG_DONT_TOUCH_PARAM {Custom} [get_bd_cells mig_7series_0]
+set_property CONFIG.BOARD_MIG_PARAM {ddr3_sdram} [get_bd_cells mig_7series_0]
+regenerate_bd_layout
+create_bd_port -dir I -type clk -freq_hz 100000000 CLK100MHZ
+startgroup
+create_bd_port -dir I -type rst ck_rst
+endgroup
+set_property location {-167 42} [get_bd_ports ck_rst]
+startgroup
+create_bd_cell -type ip -vlnv xilinx.com:ip:util_ds_buf:2.2 util_ds_buf_0
+endgroup
+INFO: [Ipptcl 7-1463] No Compatible Board Interface found. Board Tab not created in customize GUI
+set_property CONFIG.C_BUF_TYPE {BUFG} [get_bd_cells util_ds_buf_0]
+startgroup
+create_bd_cell -type ip -vlnv xilinx.com:ip:clk_wiz:6.0 clk_wiz_0
+endgroup
+set_property -dict [list \
+  CONFIG.CLKOUT2_JITTER {114.829} \
+  CONFIG.CLKOUT2_PHASE_ERROR {98.575} \
+  CONFIG.CLKOUT2_REQUESTED_OUT_FREQ {200.000} \
+  CONFIG.CLKOUT2_USED {true} \
+  CONFIG.MMCM_CLKOUT1_DIVIDE {5} \
+  CONFIG.NUM_OUT_CLKS {2} \
+  CONFIG.PRIM_SOURCE {No_buffer} \
+  CONFIG.RESET_PORT {resetn} \
+  CONFIG.RESET_TYPE {ACTIVE_LOW} \
+] [get_bd_cells clk_wiz_0]
+set_property location {1 45 121} [get_bd_cells util_ds_buf_0]
+set_property location {-112 117} [get_bd_ports CLK100MHZ]
+connect_bd_net [get_bd_ports CLK100MHZ] [get_bd_pins util_ds_buf_0/BUFG_I]
+connect_bd_net [get_bd_pins util_ds_buf_0/BUFG_O] [get_bd_pins mig_7series_0/sys_clk_i]
+delete_bd_objs [get_bd_nets util_ds_buf_0_BUFG_O]
+set_property location {1.5 298 123} [get_bd_cells clk_wiz_0]
+connect_bd_net [get_bd_pins clk_wiz_0/clk_in1] [get_bd_pins util_ds_buf_0/BUFG_O]
+set_property location {2 299 100} [get_bd_cells clk_wiz_0]
+set_property location {2 302 118} [get_bd_cells clk_wiz_0]
+set_property location {2 309 117} [get_bd_cells clk_wiz_0]
+set_property location {2 309 107} [get_bd_cells clk_wiz_0]
+connect_bd_net [get_bd_pins clk_wiz_0/clk_out1] [get_bd_pins mig_7series_0/sys_clk_i]
+delete_bd_objs [get_bd_nets clk_wiz_0_clk_out1]
+connect_bd_net [get_bd_pins util_ds_buf_0/BUFG_O] [get_bd_pins mig_7series_0/sys_clk_i]
+regenerate_bd_layout
+connect_bd_net [get_bd_ports ck_rst] [get_bd_pins clk_wiz_0/resetn]
+connect_bd_net [get_bd_ports ck_rst] [get_bd_pins mig_7series_0/sys_rst]
+regenerate_bd_layout
+connect_bd_net [get_bd_pins clk_wiz_0/clk_out2] [get_bd_pins mig_7series_0/clk_ref_i]
+regenerate_bd_layout
+startgroup
+create_bd_cell -type ip -vlnv xilinx.com:ip:axi_uartlite:2.0 axi_uartlite_0
+apply_board_connection -board_interface "usb_uart" -ip_intf "axi_uartlite_0/UART" -diagram "system" 
+INFO: [BoardInterface 100-3] current_bd_design system
+INFO: [BoardInterface 100-10] set_property CONFIG.USE_BOARD_FLOW true [get_bd_cells -quiet /axi_uartlite_0]
+INFO: [BoardInterface 100-12] set_property CONFIG.UARTLITE_BOARD_INTERFACE usb_uart [get_bd_cells -quiet /axi_uartlite_0]
+INFO: [BoardInterface 100-108] create_bd_intf_port -mode Master -vlnv xilinx.com:interface:uart_rtl:1.0 usb_uart
+INFO: [BoardInterface 100-109] connect_bd_intf_net /usb_uart /axi_uartlite_0/UART
+endgroup
+set_property location {3 557 309} [get_bd_cells axi_uartlite_0]
+startgroup
+create_bd_cell -type ip -vlnv xilinx.com:ip:microblaze:11.0 microblaze_0
+endgroup
+apply_bd_automation -rule xilinx.com:bd_rule:microblaze -config { all {1} axi_intc {1} axi_periph {Enabled} cache {8KB} clk {/clk_wiz_0/clk_out1 (100 MHz)} compress {1} cores {1} debug_module {Debug Only} disable {1} ecc {None} local_mem {16KB} preset {Real-time}}  [get_bd_cells microblaze_0]
+INFO: [BD 5-1043] It is recommended to use inline hdl version xilinx.com:inline_hdl:ilconcat:1.0 for the IP type xilinx.com:ip:xlconcat:2.1 for improved performance and reduced disk space. IPs with VLNV xilinx.com:ip:xlconcat:2.1 may be deprecated in future releases. More information on inline hdl IP is available in UG994 
+apply_bd_automation: Time (s): cpu = 00:00:10 ; elapsed = 00:00:11 . Memory (MB): peak = 3880.781 ; gain = 0.000
+regenerate_bd_layout
+regenerate_bd_layout
+regenerate_bd_layout
+startgroup
+set_property -dict [list \
+  CONFIG.C_CACHE_BYTE_SIZE {16384} \
+  CONFIG.C_DCACHE_BYTE_SIZE {32768} \
+  CONFIG.C_DCACHE_LINE_LEN {8} \
+  CONFIG.C_ICACHE_LINE_LEN {8} \
+  CONFIG.C_NUMBER_OF_RD_ADDR_BRK {1} \
+  CONFIG.C_NUMBER_OF_WR_ADDR_BRK {1} \
+] [get_bd_cells microblaze_0]
+endgroup
+regenerate_bd_layout
+startgroup
+apply_bd_automation -rule xilinx.com:bd_rule:axi4 -config { Clk_master {/clk_wiz_0/clk_out1 (100 MHz)} Clk_slave {Auto} Clk_xbar {/clk_wiz_0/clk_out1 (100 MHz)} Master {/microblaze_0 (Periph)} Slave {/axi_uartlite_0/S_AXI} ddr_seg {Auto} intc_ip {/microblaze_0_axi_periph} master_apm {0}}  [get_bd_intf_pins axi_uartlite_0/S_AXI]
+Slave segment '/axi_uartlite_0/S_AXI/Reg' is being assigned into address space '/microblaze_0/Data' at <0x4060_0000 [ 64K ]>.
+apply_bd_automation -rule xilinx.com:bd_rule:axi4 -config { Clk_master {/clk_wiz_0/clk_out1 (100 MHz)} Clk_slave {/clk_wiz_0/clk_out1 (100 MHz)} Clk_xbar {/clk_wiz_0/clk_out1 (100 MHz)} Master {/microblaze_0/M_AXI_DC} Slave {/microblaze_0_axi_intc/s_axi} ddr_seg {Auto} intc_ip {/microblaze_0_axi_periph} master_apm {0}}  [get_bd_intf_pins microblaze_0/M_AXI_DC]
+INFO: [BD 41-3093] Triggering Legacy Auto Assign Algorithm
+apply_bd_automation -rule xilinx.com:bd_rule:axi4 -config { Clk_master {/clk_wiz_0/clk_out1 (100 MHz)} Clk_slave {/clk_wiz_0/clk_out1 (100 MHz)} Clk_xbar {/clk_wiz_0/clk_out1 (100 MHz)} Master {/microblaze_0/M_AXI_IC} Slave {/microblaze_0_axi_intc/s_axi} ddr_seg {Auto} intc_ip {/microblaze_0_axi_periph} master_apm {0}}  [get_bd_intf_pins microblaze_0/M_AXI_IC]
+INFO: [BD 41-3093] Triggering Legacy Auto Assign Algorithm
+Slave segment '/axi_uartlite_0/S_AXI/Reg' is being assigned into address space '/microblaze_0/Instruction' at <0x4060_0000 [ 64K ]>.
+Slave segment '/microblaze_0_axi_intc/S_AXI/Reg' is being assigned into address space '/microblaze_0/Instruction' at <0x4120_0000 [ 64K ]>.
+apply_bd_automation -rule xilinx.com:bd_rule:axi4 -config { Clk_master {/clk_wiz_0/clk_out1 (100 MHz)} Clk_slave {/mig_7series_0/ui_clk (81 MHz)} Clk_xbar {Auto} Master {/microblaze_0 (Cached)} Slave {/mig_7series_0/S_AXI} ddr_seg {Auto} intc_ip {New AXI SmartConnect} master_apm {0}}  [get_bd_intf_pins mig_7series_0/S_AXI]
+Slave segment '/mig_7series_0/memmap/memaddr' is being assigned into address space '/microblaze_0/Data' at <0x8000_0000 [ 256M ]>.
+Slave segment '/mig_7series_0/memmap/memaddr' is being assigned into address space '/microblaze_0/Instruction' at <0x8000_0000 [ 256M ]>.
+endgroup
+regenerate_bd_layout
+undo
+INFO: [Common 17-17] undo 'regenerate_bd_layout'
+undo
+INFO: [Common 17-17] undo 'endgroup'
+INFO: [Common 17-17] undo 'apply_bd_automation -rule xilinx.com:bd_rule:axi4 -config { Clk_master {/clk_wiz_0/clk_out1 (100 MHz)} Clk_slave {/mig_7series_0/ui_clk (81 MHz)} Clk_xbar {Auto} Master {/microblaze_0 (Cached)} Slave {/mig_7series_0/S_AXI} ddr_seg {Auto} intc_ip {New AXI SmartConnect} master_apm {0}}  [get_bd_intf_pins mig_7series_0/S_AXI]'
+INFO: [Common 17-17] undo 'apply_bd_automation -rule xilinx.com:bd_rule:axi4 -config { Clk_master {/clk_wiz_0/clk_out1 (100 MHz)} Clk_slave {/clk_wiz_0/clk_out1 (100 MHz)} Clk_xbar {/clk_wiz_0/clk_out1 (100 MHz)} Master {/microblaze_0/M_AXI_IC} Slave {/microblaze_0_axi_intc/s_axi} ddr_seg {Auto} intc_ip {/microblaze_0_axi_periph} master_apm {0}}  [get_bd_intf_pins microblaze_0/M_AXI_IC]'
+INFO: [Common 17-17] undo 'apply_bd_automation -rule xilinx.com:bd_rule:axi4 -config { Clk_master {/clk_wiz_0/clk_out1 (100 MHz)} Clk_slave {/clk_wiz_0/clk_out1 (100 MHz)} Clk_xbar {/clk_wiz_0/clk_out1 (100 MHz)} Master {/microblaze_0/M_AXI_DC} Slave {/microblaze_0_axi_intc/s_axi} ddr_seg {Auto} intc_ip {/microblaze_0_axi_periph} master_apm {0}}  [get_bd_intf_pins microblaze_0/M_AXI_DC]'
+INFO: [Common 17-17] undo 'apply_bd_automation -rule xilinx.com:bd_rule:axi4 -config { Clk_master {/clk_wiz_0/clk_out1 (100 MHz)} Clk_slave {Auto} Clk_xbar {/clk_wiz_0/clk_out1 (100 MHz)} Master {/microblaze_0 (Periph)} Slave {/axi_uartlite_0/S_AXI} ddr_seg {Auto} intc_ip {/microblaze_0_axi_periph} master_apm {0}}  [get_bd_intf_pins axi_uartlite_0/S_AXI]'
+INFO: [Common 17-17] undo 'startgroup'
+undo
+INFO: [Common 17-17] undo 'regenerate_bd_layout'
+undo
+INFO: [Common 17-17] undo 'endgroup'
+INFO: [Common 17-17] undo 'set_property -dict [list \
+  CONFIG.C_CACHE_BYTE_SIZE {16384} \
+  CONFIG.C_DCACHE_BYTE_SIZE {32768} \
+  CONFIG.C_DCACHE_LINE_LEN {8} \
+  CONFIG.C_ICACHE_LINE_LEN {8} \
+  CONFIG.C_NUMBER_OF_RD_ADDR_BRK {1} \
+  CONFIG.C_NUMBER_OF_WR_ADDR_BRK {1} \
+] [get_bd_cells microblaze_0]'
+INFO: [Common 17-17] undo 'startgroup'
+undo
+INFO: [Common 17-17] undo 'regenerate_bd_layout'
+undo
+INFO: [Common 17-17] undo 'regenerate_bd_layout'
+undo
+INFO: [Common 17-17] undo 'regenerate_bd_layout'
+undo
+INFO: [Common 17-17] undo 'apply_bd_automation -rule xilinx.com:bd_rule:microblaze -config { all {1} axi_intc {1} axi_periph {Enabled} cache {8KB} clk {/clk_wiz_0/clk_out1 (100 MHz)} compress {1} cores {1} debug_module {Debug Only} disable {1} ecc {None} local_mem {16KB} preset {Real-time}}  [get_bd_cells microblaze_0]'
+delete_bd_objs [get_bd_cells microblaze_0]
+regenerate_bd_layout
+startgroup
+create_bd_cell -type ip -vlnv xilinx.com:ip:microblaze:11.0 microblaze_0
+endgroup
+apply_bd_automation -rule xilinx.com:bd_rule:microblaze -config { all {1} axi_intc {1} axi_periph {Enabled} cache {8KB} clk {/clk_wiz_0/clk_out1 (100 MHz)} compress {1} cores {1} debug_module {Debug Only} disable {1} ecc {None} local_mem {16KB} preset {Real-time}}  [get_bd_cells microblaze_0]
+INFO: [BD 5-1043] It is recommended to use inline hdl version xilinx.com:inline_hdl:ilconcat:1.0 for the IP type xilinx.com:ip:xlconcat:2.1 for improved performance and reduced disk space. IPs with VLNV xilinx.com:ip:xlconcat:2.1 may be deprecated in future releases. More information on inline hdl IP is available in UG994 
+regenerate_bd_layout
+startgroup
+set_property -dict [list \
+  CONFIG.C_CACHE_BYTE_SIZE {16384} \
+  CONFIG.C_DCACHE_BYTE_SIZE {32768} \
+  CONFIG.C_DCACHE_LINE_LEN {8} \
+  CONFIG.C_ICACHE_LINE_LEN {8} \
+  CONFIG.C_NUMBER_OF_RD_ADDR_BRK {1} \
+  CONFIG.C_NUMBER_OF_WR_ADDR_BRK {1} \
+] [get_bd_cells microblaze_0]
+endgroup
+regenerate_bd_layout
+startgroup
+create_bd_cell -type ip -vlnv xilinx.com:ip:axi_timer:2.0 axi_timer_0
+endgroup
+set_property location {4 748 113} [get_bd_cells axi_timer_0]
+startgroup
+apply_bd_automation -rule xilinx.com:bd_rule:axi4 -config { Clk_master {/clk_wiz_0/clk_out1 (100 MHz)} Clk_slave {Auto} Clk_xbar {/clk_wiz_0/clk_out1 (100 MHz)} Master {/microblaze_0 (Periph)} Slave {/axi_timer_0/S_AXI} ddr_seg {Auto} intc_ip {/microblaze_0_axi_periph} master_apm {0}}  [get_bd_intf_pins axi_timer_0/S_AXI]
+Slave segment '/axi_timer_0/S_AXI/Reg' is being assigned into address space '/microblaze_0/Data' at <0x41C0_0000 [ 64K ]>.
+apply_bd_automation -rule xilinx.com:bd_rule:axi4 -config { Clk_master {/clk_wiz_0/clk_out1 (100 MHz)} Clk_slave {Auto} Clk_xbar {/clk_wiz_0/clk_out1 (100 MHz)} Master {/microblaze_0 (Periph)} Slave {/axi_uartlite_0/S_AXI} ddr_seg {Auto} intc_ip {/microblaze_0_axi_periph} master_apm {0}}  [get_bd_intf_pins axi_uartlite_0/S_AXI]
+Slave segment '/axi_uartlite_0/S_AXI/Reg' is being assigned into address space '/microblaze_0/Data' at <0x4060_0000 [ 64K ]>.
+apply_bd_automation -rule xilinx.com:bd_rule:axi4 -config { Clk_master {/clk_wiz_0/clk_out1 (100 MHz)} Clk_slave {/clk_wiz_0/clk_out1 (100 MHz)} Clk_xbar {/clk_wiz_0/clk_out1 (100 MHz)} Master {/microblaze_0/M_AXI_DC} Slave {/microblaze_0_axi_intc/s_axi} ddr_seg {Auto} intc_ip {/microblaze_0_axi_periph} master_apm {0}}  [get_bd_intf_pins microblaze_0/M_AXI_DC]
+INFO: [BD 41-3093] Triggering Legacy Auto Assign Algorithm
+apply_bd_automation -rule xilinx.com:bd_rule:axi4 -config { Clk_master {/clk_wiz_0/clk_out1 (100 MHz)} Clk_slave {/clk_wiz_0/clk_out1 (100 MHz)} Clk_xbar {/clk_wiz_0/clk_out1 (100 MHz)} Master {/microblaze_0/M_AXI_IC} Slave {/microblaze_0_axi_intc/s_axi} ddr_seg {Auto} intc_ip {/microblaze_0_axi_periph} master_apm {0}}  [get_bd_intf_pins microblaze_0/M_AXI_IC]
+INFO: [BD 41-3093] Triggering Legacy Auto Assign Algorithm
+Slave segment '/axi_timer_0/S_AXI/Reg' is being assigned into address space '/microblaze_0/Instruction' at <0x41C0_0000 [ 64K ]>.
+Slave segment '/axi_uartlite_0/S_AXI/Reg' is being assigned into address space '/microblaze_0/Instruction' at <0x4060_0000 [ 64K ]>.
+Slave segment '/microblaze_0_axi_intc/S_AXI/Reg' is being assigned into address space '/microblaze_0/Instruction' at <0x4120_0000 [ 64K ]>.
+apply_bd_automation -rule xilinx.com:bd_rule:axi4 -config { Clk_master {/clk_wiz_0/clk_out1 (100 MHz)} Clk_slave {/mig_7series_0/ui_clk (81 MHz)} Clk_xbar {Auto} Master {/microblaze_0 (Cached)} Slave {/mig_7series_0/S_AXI} ddr_seg {Auto} intc_ip {New AXI SmartConnect} master_apm {0}}  [get_bd_intf_pins mig_7series_0/S_AXI]
+Slave segment '/mig_7series_0/memmap/memaddr' is being assigned into address space '/microblaze_0/Data' at <0x8000_0000 [ 256M ]>.
+Slave segment '/mig_7series_0/memmap/memaddr' is being assigned into address space '/microblaze_0/Instruction' at <0x8000_0000 [ 256M ]>.
+endgroup
+startgroup
+connect_bd_net [get_bd_pins axi_timer_0/interrupt] [get_bd_pins microblaze_0_xlconcat/In0]
+endgroup
+connect_bd_net [get_bd_pins axi_uartlite_0/interrupt] [get_bd_pins microblaze_0_xlconcat/In1]
+regenerate_bd_layout
+validate_bd_design
+clk_domain: system_util_ds_buf_0_0_BUFG_O, clk_domain_1: system_clk_wiz_0_0_clk_out1, clkDomainValSrc_1: DEFAULT, clk_domain_ctrl: 0
+clk_domain: system_CLK100MHZ, clk_domain_1: system_util_ds_buf_0_0_BUFG_O, clkDomainValSrc_1: PROPAGATED, clk_domain_ctrl: 0
+clk_domain: system_CLK100MHZ, clk_domain_1: system_CLK100MHZ, clkDomainValSrc_1: PROPAGATED, clk_domain_ctrl: 0
+WARNING: [filemgmt 56-443] The ECC Algorithm string is empty. Setting the Memory Map to default ECC value to ECC_NONE.
+INFO: [xilinx.com:ip:clk_wiz:6.0-1] /clk_wiz_0 clk_wiz propagate
+INFO: [xilinx.com:ip:microblaze:11.0-16] /microblaze_0: Setting D-cache cacheable area base address C_DCACHE_BASEADDR to 0x80000000 and high address C_DCACHE_HIGHADDR to 0x8FFFFFFF.
+INFO: [xilinx.com:ip:microblaze:11.0-16] /microblaze_0: Setting I-cache cacheable area base address C_ICACHE_BASEADDR to 0x80000000 and high address C_ICACHE_HIGHADDR to 0x8FFFFFFF.
+INFO: [xilinx.com:ip:microblaze:11.0-9] /microblaze_0: Setting C_BASE_VECTORS to 0x00000000.
+INFO: [xilinx.com:ip:axi_intc:4.1-1] /microblaze_0_axi_intc: The AXI INTC core has been configured to operate with synchronous clocks.
+validate_bd_design: Time (s): cpu = 00:00:06 ; elapsed = 00:00:07 . Memory (MB): peak = 3880.781 ; gain = 0.000
+make_wrapper -files [get_files C:/Users/fraj/OneDrive/Desktop/PFE/vivado/uart_AXI_Timer_Interrupts/uart_AXI_Timer_Interrupts.srcs/sources_1/bd/system/system.bd] -top
+INFO: [BD 41-1662] The design 'system.bd' is already validated. Therefore parameter propagation will not be re-run.
+WARNING: [filemgmt 56-443] The ECC Algorithm string is empty. Setting the Memory Map to default ECC value to ECC_NONE.
+WARNING: [filemgmt 56-443] The ECC Algorithm string is empty. Setting the Memory Map to default ECC value to ECC_NONE.
+Wrote  : <C:\Users\fraj\OneDrive\Desktop\PFE\vivado\uart_AXI_Timer_Interrupts\uart_AXI_Timer_Interrupts.srcs\sources_1\bd\system\system.bd> 
+Wrote  : <C:/Users/fraj/OneDrive/Desktop/PFE/vivado/uart_AXI_Timer_Interrupts/uart_AXI_Timer_Interrupts.srcs/sources_1/bd/system/ui/bd_c954508f.ui> 
+Verilog Output written to : C:/Users/fraj/OneDrive/Desktop/PFE/vivado/uart_AXI_Timer_Interrupts/uart_AXI_Timer_Interrupts.gen/sources_1/bd/system/synth/system.v
+Verilog Output written to : C:/Users/fraj/OneDrive/Desktop/PFE/vivado/uart_AXI_Timer_Interrupts/uart_AXI_Timer_Interrupts.gen/sources_1/bd/system/sim/system.v
+Verilog Output written to : C:/Users/fraj/OneDrive/Desktop/PFE/vivado/uart_AXI_Timer_Interrupts/uart_AXI_Timer_Interrupts.gen/sources_1/bd/system/hdl/system_wrapper.v
+add_files -norecurse c:/Users/fraj/OneDrive/Desktop/PFE/vivado/uart_AXI_Timer_Interrupts/uart_AXI_Timer_Interrupts.gen/sources_1/bd/system/hdl/system_wrapper.v
+update_compile_order -fileset sources_1
+apply_bd_automation -rule xilinx.com:bd_rule:microblaze -config { all {1} axi_intc {1} axi_periph {Enabled} cache {8KB} clk {/clk_wiz_0/clk_out1 (100 MHz)} compress {1} cores {1} debug_module {Debug Only} disable {1} ecc {None} local_mem {16KB} preset {None}}  [get_bd_cells microblaze_0]
+INFO: [xilinx.com:ip:microblaze:11.0-100] MicroBlaze Conversion Block Automation dismissed. It can be activated again with "set_property CONFIG.C_ENABLE_CONVERSION 1 [get_bd_cells /microblaze_0]".
+save_bd_design
+Wrote  : <C:\Users\fraj\OneDrive\Desktop\PFE\vivado\uart_AXI_Timer_Interrupts\uart_AXI_Timer_Interrupts.srcs\sources_1\bd\system\system.bd> 
+launch_runs impl_1 -to_step write_bitstream -jobs 4
+clk_domain: system_CLK100MHZ, clk_domain_1: system_CLK100MHZ, clkDomainValSrc_1: PROPAGATED, clk_domain_ctrl: 0
+clk_domain: system_CLK100MHZ, clk_domain_1: system_CLK100MHZ, clkDomainValSrc_1: PROPAGATED, clk_domain_ctrl: 0
+WARNING: [filemgmt 56-443] The ECC Algorithm string is empty. Setting the Memory Map to default ECC value to ECC_NONE.
+WARNING: [filemgmt 56-443] The ECC Algorithm string is empty. Setting the Memory Map to default ECC value to ECC_NONE.
+INFO: [xilinx.com:ip:clk_wiz:6.0-1] /clk_wiz_0 clk_wiz propagate
+INFO: [xilinx.com:ip:clk_wiz:6.0-1] /clk_wiz_0 clk_wiz propagate
+INFO: [xilinx.com:ip:microblaze:11.0-16] /microblaze_0: Setting D-cache cacheable area base address C_DCACHE_BASEADDR to 0x80000000 and high address C_DCACHE_HIGHADDR to 0x8FFFFFFF.
+INFO: [xilinx.com:ip:microblaze:11.0-16] /microblaze_0: Setting I-cache cacheable area base address C_ICACHE_BASEADDR to 0x80000000 and high address C_ICACHE_HIGHADDR to 0x8FFFFFFF.
+INFO: [xilinx.com:ip:microblaze:11.0-9] /microblaze_0: Setting C_BASE_VECTORS to 0x00000000.
+INFO: [xilinx.com:ip:axi_intc:4.1-1] /microblaze_0_axi_intc: The AXI INTC core has been configured to operate with synchronous clocks.
+INFO: [xilinx.com:ip:axi_intc:4.1-1] /microblaze_0_axi_intc: The AXI INTC core has been configured to operate with synchronous clocks.
+Wrote  : <C:\Users\fraj\OneDrive\Desktop\PFE\vivado\uart_AXI_Timer_Interrupts\uart_AXI_Timer_Interrupts.srcs\sources_1\bd\system\system.bd> 
+Verilog Output written to : C:/Users/fraj/OneDrive/Desktop/PFE/vivado/uart_AXI_Timer_Interrupts/uart_AXI_Timer_Interrupts.gen/sources_1/bd/system/synth/system.v
+Verilog Output written to : C:/Users/fraj/OneDrive/Desktop/PFE/vivado/uart_AXI_Timer_Interrupts/uart_AXI_Timer_Interrupts.gen/sources_1/bd/system/sim/system.v
+Verilog Output written to : C:/Users/fraj/OneDrive/Desktop/PFE/vivado/uart_AXI_Timer_Interrupts/uart_AXI_Timer_Interrupts.gen/sources_1/bd/system/hdl/system_wrapper.v
+INFO: [BD 41-1029] Generation completed for the IP Integrator block mig_7series_0 .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block util_ds_buf_0 .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block clk_wiz_0 .
+WARNING: [IP_Flow 19-4994] Overwriting existing constraint file 'c:/Users/fraj/OneDrive/Desktop/PFE/vivado/uart_AXI_Timer_Interrupts/uart_AXI_Timer_Interrupts.gen/sources_1/bd/system/ip/system_axi_uartlite_0_0/system_axi_uartlite_0_0_ooc.xdc'
+INFO: [BD 41-1029] Generation completed for the IP Integrator block axi_uartlite_0 .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block microblaze_0 .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block microblaze_0_local_memory/dlmb_v10 .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block microblaze_0_local_memory/ilmb_v10 .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block microblaze_0_local_memory/dlmb_bram_if_cntlr .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block microblaze_0_local_memory/ilmb_bram_if_cntlr .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block microblaze_0_local_memory/lmb_bram .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block microblaze_0_axi_periph/xbar .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block microblaze_0_axi_intc .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block microblaze_0_xlconcat .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block mdm_1 .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block rst_clk_wiz_0_100M .
+WARNING: [IP_Flow 19-4994] Overwriting existing constraint file 'c:/Users/fraj/OneDrive/Desktop/PFE/vivado/uart_AXI_Timer_Interrupts/uart_AXI_Timer_Interrupts.gen/sources_1/bd/system/ip/system_axi_timer_0_0/system_axi_timer_0_0_ooc.xdc'
+INFO: [BD 41-1029] Generation completed for the IP Integrator block axi_timer_0 .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block rst_mig_7series_0_81M .
+WARNING: [IP_Flow 19-4994] Overwriting existing constraint file 'c:/Users/fraj/OneDrive/Desktop/PFE/vivado/uart_AXI_Timer_Interrupts/uart_AXI_Timer_Interrupts.gen/sources_1/bd/system/ip/system_microblaze_0_axi_periph_imp_auto_pc_3/system_microblaze_0_axi_periph_imp_auto_pc_3_ooc.xdc'
+INFO: [BD 41-1029] Generation completed for the IP Integrator block microblaze_0_axi_periph/s00_couplers/auto_pc .
+WARNING: [IP_Flow 19-4994] Overwriting existing constraint file 'c:/Users/fraj/OneDrive/Desktop/PFE/vivado/uart_AXI_Timer_Interrupts/uart_AXI_Timer_Interrupts.gen/sources_1/bd/system/ip/system_microblaze_0_axi_periph_imp_auto_us_0/system_microblaze_0_axi_periph_imp_auto_us_0_ooc.xdc'
+INFO: [BD 41-1029] Generation completed for the IP Integrator block microblaze_0_axi_periph/s00_couplers/auto_us .
+WARNING: [IP_Flow 19-4994] Overwriting existing constraint file 'c:/Users/fraj/OneDrive/Desktop/PFE/vivado/uart_AXI_Timer_Interrupts/uart_AXI_Timer_Interrupts.gen/sources_1/bd/system/ip/system_microblaze_0_axi_periph_imp_auto_us_1/system_microblaze_0_axi_periph_imp_auto_us_1_ooc.xdc'
+INFO: [BD 41-1029] Generation completed for the IP Integrator block microblaze_0_axi_periph/s01_couplers/auto_us .
+WARNING: [IP_Flow 19-4994] Overwriting existing constraint file 'c:/Users/fraj/OneDrive/Desktop/PFE/vivado/uart_AXI_Timer_Interrupts/uart_AXI_Timer_Interrupts.gen/sources_1/bd/system/ip/system_microblaze_0_axi_periph_imp_auto_us_2/system_microblaze_0_axi_periph_imp_auto_us_2_ooc.xdc'
+INFO: [BD 41-1029] Generation completed for the IP Integrator block microblaze_0_axi_periph/s02_couplers/auto_us .
+WARNING: [IP_Flow 19-4994] Overwriting existing constraint file 'c:/Users/fraj/OneDrive/Desktop/PFE/vivado/uart_AXI_Timer_Interrupts/uart_AXI_Timer_Interrupts.gen/sources_1/bd/system/ip/system_microblaze_0_axi_periph_imp_auto_ds_0/system_microblaze_0_axi_periph_imp_auto_ds_0_ooc.xdc'
+INFO: [BD 41-1029] Generation completed for the IP Integrator block microblaze_0_axi_periph/m00_couplers/auto_ds .
+WARNING: [IP_Flow 19-4994] Overwriting existing constraint file 'c:/Users/fraj/OneDrive/Desktop/PFE/vivado/uart_AXI_Timer_Interrupts/uart_AXI_Timer_Interrupts.gen/sources_1/bd/system/ip/system_microblaze_0_axi_periph_imp_auto_pc_0/system_microblaze_0_axi_periph_imp_auto_pc_0_ooc.xdc'
+INFO: [BD 41-1029] Generation completed for the IP Integrator block microblaze_0_axi_periph/m00_couplers/auto_pc .
+WARNING: [IP_Flow 19-4994] Overwriting existing constraint file 'c:/Users/fraj/OneDrive/Desktop/PFE/vivado/uart_AXI_Timer_Interrupts/uart_AXI_Timer_Interrupts.gen/sources_1/bd/system/ip/system_microblaze_0_axi_periph_imp_auto_ds_1/system_microblaze_0_axi_periph_imp_auto_ds_1_ooc.xdc'
+INFO: [BD 41-1029] Generation completed for the IP Integrator block microblaze_0_axi_periph/m01_couplers/auto_ds .
+WARNING: [IP_Flow 19-4994] Overwriting existing constraint file 'c:/Users/fraj/OneDrive/Desktop/PFE/vivado/uart_AXI_Timer_Interrupts/uart_AXI_Timer_Interrupts.gen/sources_1/bd/system/ip/system_microblaze_0_axi_periph_imp_auto_pc_1/system_microblaze_0_axi_periph_imp_auto_pc_1_ooc.xdc'
+INFO: [BD 41-1029] Generation completed for the IP Integrator block microblaze_0_axi_periph/m01_couplers/auto_pc .
+WARNING: [IP_Flow 19-4994] Overwriting existing constraint file 'c:/Users/fraj/OneDrive/Desktop/PFE/vivado/uart_AXI_Timer_Interrupts/uart_AXI_Timer_Interrupts.gen/sources_1/bd/system/ip/system_microblaze_0_axi_periph_imp_auto_ds_2/system_microblaze_0_axi_periph_imp_auto_ds_2_ooc.xdc'
+INFO: [BD 41-1029] Generation completed for the IP Integrator block microblaze_0_axi_periph/m02_couplers/auto_ds .
+WARNING: [IP_Flow 19-4994] Overwriting existing constraint file 'c:/Users/fraj/OneDrive/Desktop/PFE/vivado/uart_AXI_Timer_Interrupts/uart_AXI_Timer_Interrupts.gen/sources_1/bd/system/ip/system_microblaze_0_axi_periph_imp_auto_pc_2/system_microblaze_0_axi_periph_imp_auto_pc_2_ooc.xdc'
+INFO: [BD 41-1029] Generation completed for the IP Integrator block microblaze_0_axi_periph/m02_couplers/auto_pc .
+WARNING: [IP_Flow 19-4994] Overwriting existing constraint file 'c:/Users/fraj/OneDrive/Desktop/PFE/vivado/uart_AXI_Timer_Interrupts/uart_AXI_Timer_Interrupts.gen/sources_1/bd/system/ip/system_microblaze_0_axi_periph_imp_auto_cc_0/system_microblaze_0_axi_periph_imp_auto_cc_0_ooc.xdc'
+INFO: [BD 41-1029] Generation completed for the IP Integrator block microblaze_0_axi_periph/m03_couplers/auto_cc .
+Exporting to file C:/Users/fraj/OneDrive/Desktop/PFE/vivado/uart_AXI_Timer_Interrupts/uart_AXI_Timer_Interrupts.gen/sources_1/bd/system/hw_handoff/system.hwh
+Generated Hardware Definition File C:/Users/fraj/OneDrive/Desktop/PFE/vivado/uart_AXI_Timer_Interrupts/uart_AXI_Timer_Interrupts.gen/sources_1/bd/system/synth/system.hwdef
+INFO: [IP_Flow 19-6930] IPCACHE: runCacheChecks() number of threads = 8
+INFO: [IP_Flow 19-6921] IPCACHE: Adding cache check func to thread queue for IP system_axi_timer_0_0
+INFO: [IP_Flow 19-6921] IPCACHE: Adding cache check func to thread queue for IP system_axi_uartlite_0_0
+INFO: [IP_Flow 19-6921] IPCACHE: Adding cache check func to thread queue for IP system_clk_wiz_0_0
+INFO: [IP_Flow 19-6921] IPCACHE: Adding cache check func to thread queue for IP system_dlmb_bram_if_cntlr_1
+INFO: [IP_Flow 19-6921] IPCACHE: Adding cache check func to thread queue for IP system_dlmb_v10_1
+INFO: [IP_Flow 19-6921] IPCACHE: Adding cache check func to thread queue for IP system_ilmb_bram_if_cntlr_1
+INFO: [IP_Flow 19-6921] IPCACHE: Adding cache check func to thread queue for IP system_ilmb_v10_1
+INFO: [IP_Flow 19-6921] IPCACHE: Adding cache check func to thread queue for IP system_lmb_bram_1
+INFO: [IP_Flow 19-6921] IPCACHE: Adding cache check func to thread queue for IP system_mdm_1_1
+INFO: [IP_Flow 19-6921] IPCACHE: Adding cache check func to thread queue for IP system_microblaze_0_1
+INFO: [IP_Flow 19-6921] IPCACHE: Adding cache check func to thread queue for IP system_microblaze_0_axi_intc_1
+INFO: [IP_Flow 19-6921] IPCACHE: Adding cache check func to thread queue for IP system_microblaze_0_axi_periph_imp_auto_cc_0
+INFO: [IP_Flow 19-6921] IPCACHE: Adding cache check func to thread queue for IP system_microblaze_0_axi_periph_imp_auto_ds_0
+INFO: [IP_Flow 19-6921] IPCACHE: Adding cache check func to thread queue for IP system_microblaze_0_axi_periph_imp_auto_ds_1
+INFO: [IP_Flow 19-6921] IPCACHE: Adding cache check func to thread queue for IP system_microblaze_0_axi_periph_imp_auto_ds_2
+INFO: [IP_Flow 19-6921] IPCACHE: Adding cache check func to thread queue for IP system_microblaze_0_axi_periph_imp_auto_pc_0
+INFO: [IP_Flow 19-6921] IPCACHE: Adding cache check func to thread queue for IP system_microblaze_0_axi_periph_imp_auto_pc_1
+INFO: [IP_Flow 19-6921] IPCACHE: Adding cache check func to thread queue for IP system_microblaze_0_axi_periph_imp_auto_pc_2
+INFO: [IP_Flow 19-6921] IPCACHE: Adding cache check func to thread queue for IP system_microblaze_0_axi_periph_imp_auto_pc_3
+INFO: [IP_Flow 19-6921] IPCACHE: Adding cache check func to thread queue for IP system_microblaze_0_axi_periph_imp_auto_us_0
+INFO: [IP_Flow 19-6921] IPCACHE: Adding cache check func to thread queue for IP system_microblaze_0_axi_periph_imp_auto_us_1
+INFO: [IP_Flow 19-6921] IPCACHE: Adding cache check func to thread queue for IP system_microblaze_0_axi_periph_imp_auto_us_2
+INFO: [IP_Flow 19-6921] IPCACHE: Adding cache check func to thread queue for IP system_microblaze_0_axi_periph_imp_xbar_1
+INFO: [IP_Flow 19-6921] IPCACHE: Adding cache check func to thread queue for IP system_rst_clk_wiz_0_100M_1
+INFO: [IP_Flow 19-6921] IPCACHE: Adding cache check func to thread queue for IP system_rst_mig_7series_0_81M_1
+INFO: [IP_Flow 19-6921] IPCACHE: Adding cache check func to thread queue for IP system_util_ds_buf_0_0
+INFO: [IP_Flow 19-8020] IPCACHE: runCacheChecks() calling threadPool finishWork()
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: system_axi_timer_0_0
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: system_axi_uartlite_0_0
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: system_clk_wiz_0_0
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: system_dlmb_v10_1
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: system_ilmb_v10_1
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: system_lmb_bram_1
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: system_mdm_1_1
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: system_microblaze_0_1
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: system_microblaze_0_axi_periph_imp_xbar_1
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: system_dlmb_bram_if_cntlr_1
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: system_ilmb_bram_if_cntlr_1
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: system_util_ds_buf_0_0
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: system_rst_mig_7series_0_81M_1
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: system_rst_clk_wiz_0_100M_1
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: system_microblaze_0_axi_intc_1
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: system_microblaze_0_axi_periph_imp_auto_cc_0
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: system_microblaze_0_axi_periph_imp_auto_ds_0
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: system_microblaze_0_axi_periph_imp_auto_ds_1
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: system_microblaze_0_axi_periph_imp_auto_ds_2
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: system_microblaze_0_axi_periph_imp_auto_pc_0
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: system_microblaze_0_axi_periph_imp_auto_pc_1
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: system_microblaze_0_axi_periph_imp_auto_pc_2
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: system_microblaze_0_axi_periph_imp_auto_pc_3
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: system_microblaze_0_axi_periph_imp_auto_us_0
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: system_microblaze_0_axi_periph_imp_auto_us_1
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: system_microblaze_0_axi_periph_imp_auto_us_2
+[Mon May 11 14:27:12 2026] Launched system_microblaze_0_axi_intc_1_synth_1, system_microblaze_0_axi_periph_imp_xbar_1_synth_1, system_microblaze_0_axi_periph_imp_auto_ds_2_synth_1, system_microblaze_0_axi_periph_imp_auto_pc_2_synth_1, system_microblaze_0_axi_periph_imp_auto_pc_1_synth_1, system_clk_wiz_0_0_synth_1, system_axi_uartlite_0_0_synth_1, system_dlmb_v10_1_synth_1, system_dlmb_bram_if_cntlr_1_synth_1, system_microblaze_0_1_synth_1, system_util_ds_buf_0_0_synth_1, system_ilmb_v10_1_synth_1, system_ilmb_bram_if_cntlr_1_synth_1, system_lmb_bram_1_synth_1, system_mig_7series_0_0_synth_1, system_microblaze_0_axi_periph_imp_auto_pc_3_synth_1, system_microblaze_0_axi_periph_imp_auto_us_0_synth_1, system_rst_mig_7series_0_81M_1_synth_1, system_microblaze_0_axi_periph_imp_auto_us_1_synth_1, system_microblaze_0_axi_periph_imp_auto_us_2_synth_1, system_microblaze_0_axi_periph_imp_auto_ds_0_synth_1, system_microblaze_0_axi_periph_imp_auto_pc_0_synth_1, system_microblaze_0_axi_periph_imp_auto_cc_0_synth_1, system_axi_timer_0_0_synth_1, system_microblaze_0_axi_periph_imp_auto_ds_1_synth_1, system_mdm_1_1_synth_1, system_rst_clk_wiz_0_100M_1_synth_1, synth_1...
+Run output will be captured here:
+system_microblaze_0_axi_intc_1_synth_1: C:/Users/fraj/OneDrive/Desktop/PFE/vivado/uart_AXI_Timer_Interrupts/uart_AXI_Timer_Interrupts.runs/system_microblaze_0_axi_intc_1_synth_1/runme.log
+system_microblaze_0_axi_periph_imp_xbar_1_synth_1: C:/Users/fraj/OneDrive/Desktop/PFE/vivado/uart_AXI_Timer_Interrupts/uart_AXI_Timer_Interrupts.runs/system_microblaze_0_axi_periph_imp_xbar_1_synth_1/runme.log
+system_microblaze_0_axi_periph_imp_auto_ds_2_synth_1: C:/Users/fraj/OneDrive/Desktop/PFE/vivado/uart_AXI_Timer_Interrupts/uart_AXI_Timer_Interrupts.runs/system_microblaze_0_axi_periph_imp_auto_ds_2_synth_1/runme.log
+system_microblaze_0_axi_periph_imp_auto_pc_2_synth_1: C:/Users/fraj/OneDrive/Desktop/PFE/vivado/uart_AXI_Timer_Interrupts/uart_AXI_Timer_Interrupts.runs/system_microblaze_0_axi_periph_imp_auto_pc_2_synth_1/runme.log
+system_microblaze_0_axi_periph_imp_auto_pc_1_synth_1: C:/Users/fraj/OneDrive/Desktop/PFE/vivado/uart_AXI_Timer_Interrupts/uart_AXI_Timer_Interrupts.runs/system_microblaze_0_axi_periph_imp_auto_pc_1_synth_1/runme.log
+system_clk_wiz_0_0_synth_1: C:/Users/fraj/OneDrive/Desktop/PFE/vivado/uart_AXI_Timer_Interrupts/uart_AXI_Timer_Interrupts.runs/system_clk_wiz_0_0_synth_1/runme.log
+system_axi_uartlite_0_0_synth_1: C:/Users/fraj/OneDrive/Desktop/PFE/vivado/uart_AXI_Timer_Interrupts/uart_AXI_Timer_Interrupts.runs/system_axi_uartlite_0_0_synth_1/runme.log
+system_dlmb_v10_1_synth_1: C:/Users/fraj/OneDrive/Desktop/PFE/vivado/uart_AXI_Timer_Interrupts/uart_AXI_Timer_Interrupts.runs/system_dlmb_v10_1_synth_1/runme.log
+system_dlmb_bram_if_cntlr_1_synth_1: C:/Users/fraj/OneDrive/Desktop/PFE/vivado/uart_AXI_Timer_Interrupts/uart_AXI_Timer_Interrupts.runs/system_dlmb_bram_if_cntlr_1_synth_1/runme.log
+system_microblaze_0_1_synth_1: C:/Users/fraj/OneDrive/Desktop/PFE/vivado/uart_AXI_Timer_Interrupts/uart_AXI_Timer_Interrupts.runs/system_microblaze_0_1_synth_1/runme.log
+system_util_ds_buf_0_0_synth_1: C:/Users/fraj/OneDrive/Desktop/PFE/vivado/uart_AXI_Timer_Interrupts/uart_AXI_Timer_Interrupts.runs/system_util_ds_buf_0_0_synth_1/runme.log
+system_ilmb_v10_1_synth_1: C:/Users/fraj/OneDrive/Desktop/PFE/vivado/uart_AXI_Timer_Interrupts/uart_AXI_Timer_Interrupts.runs/system_ilmb_v10_1_synth_1/runme.log
+system_ilmb_bram_if_cntlr_1_synth_1: C:/Users/fraj/OneDrive/Desktop/PFE/vivado/uart_AXI_Timer_Interrupts/uart_AXI_Timer_Interrupts.runs/system_ilmb_bram_if_cntlr_1_synth_1/runme.log
+system_lmb_bram_1_synth_1: C:/Users/fraj/OneDrive/Desktop/PFE/vivado/uart_AXI_Timer_Interrupts/uart_AXI_Timer_Interrupts.runs/system_lmb_bram_1_synth_1/runme.log
+system_mig_7series_0_0_synth_1: C:/Users/fraj/OneDrive/Desktop/PFE/vivado/uart_AXI_Timer_Interrupts/uart_AXI_Timer_Interrupts.runs/system_mig_7series_0_0_synth_1/runme.log
+system_microblaze_0_axi_periph_imp_auto_pc_3_synth_1: C:/Users/fraj/OneDrive/Desktop/PFE/vivado/uart_AXI_Timer_Interrupts/uart_AXI_Timer_Interrupts.runs/system_microblaze_0_axi_periph_imp_auto_pc_3_synth_1/runme.log
+system_microblaze_0_axi_periph_imp_auto_us_0_synth_1: C:/Users/fraj/OneDrive/Desktop/PFE/vivado/uart_AXI_Timer_Interrupts/uart_AXI_Timer_Interrupts.runs/system_microblaze_0_axi_periph_imp_auto_us_0_synth_1/runme.log
+system_rst_mig_7series_0_81M_1_synth_1: C:/Users/fraj/OneDrive/Desktop/PFE/vivado/uart_AXI_Timer_Interrupts/uart_AXI_Timer_Interrupts.runs/system_rst_mig_7series_0_81M_1_synth_1/runme.log
+system_microblaze_0_axi_periph_imp_auto_us_1_synth_1: C:/Users/fraj/OneDrive/Desktop/PFE/vivado/uart_AXI_Timer_Interrupts/uart_AXI_Timer_Interrupts.runs/system_microblaze_0_axi_periph_imp_auto_us_1_synth_1/runme.log
+system_microblaze_0_axi_periph_imp_auto_us_2_synth_1: C:/Users/fraj/OneDrive/Desktop/PFE/vivado/uart_AXI_Timer_Interrupts/uart_AXI_Timer_Interrupts.runs/system_microblaze_0_axi_periph_imp_auto_us_2_synth_1/runme.log
+system_microblaze_0_axi_periph_imp_auto_ds_0_synth_1: C:/Users/fraj/OneDrive/Desktop/PFE/vivado/uart_AXI_Timer_Interrupts/uart_AXI_Timer_Interrupts.runs/system_microblaze_0_axi_periph_imp_auto_ds_0_synth_1/runme.log
+system_microblaze_0_axi_periph_imp_auto_pc_0_synth_1: C:/Users/fraj/OneDrive/Desktop/PFE/vivado/uart_AXI_Timer_Interrupts/uart_AXI_Timer_Interrupts.runs/system_microblaze_0_axi_periph_imp_auto_pc_0_synth_1/runme.log
+system_microblaze_0_axi_periph_imp_auto_cc_0_synth_1: C:/Users/fraj/OneDrive/Desktop/PFE/vivado/uart_AXI_Timer_Interrupts/uart_AXI_Timer_Interrupts.runs/system_microblaze_0_axi_periph_imp_auto_cc_0_synth_1/runme.log
+system_axi_timer_0_0_synth_1: C:/Users/fraj/OneDrive/Desktop/PFE/vivado/uart_AXI_Timer_Interrupts/uart_AXI_Timer_Interrupts.runs/system_axi_timer_0_0_synth_1/runme.log
+system_microblaze_0_axi_periph_imp_auto_ds_1_synth_1: C:/Users/fraj/OneDrive/Desktop/PFE/vivado/uart_AXI_Timer_Interrupts/uart_AXI_Timer_Interrupts.runs/system_microblaze_0_axi_periph_imp_auto_ds_1_synth_1/runme.log
+system_mdm_1_1_synth_1: C:/Users/fraj/OneDrive/Desktop/PFE/vivado/uart_AXI_Timer_Interrupts/uart_AXI_Timer_Interrupts.runs/system_mdm_1_1_synth_1/runme.log
+system_rst_clk_wiz_0_100M_1_synth_1: C:/Users/fraj/OneDrive/Desktop/PFE/vivado/uart_AXI_Timer_Interrupts/uart_AXI_Timer_Interrupts.runs/system_rst_clk_wiz_0_100M_1_synth_1/runme.log
+synth_1: C:/Users/fraj/OneDrive/Desktop/PFE/vivado/uart_AXI_Timer_Interrupts/uart_AXI_Timer_Interrupts.runs/synth_1/runme.log
+[Mon May 11 14:27:13 2026] Launched impl_1...
+Run output will be captured here: C:/Users/fraj/OneDrive/Desktop/PFE/vivado/uart_AXI_Timer_Interrupts/uart_AXI_Timer_Interrupts.runs/impl_1/runme.log
+launch_runs: Time (s): cpu = 00:01:16 ; elapsed = 00:01:20 . Memory (MB): peak = 3880.781 ; gain = 0.000
+add_files -fileset constrs_1 -norecurse C:/Users/fraj/Downloads/Arty-A7-100-Master.xdc
+reset_run synth_1
+INFO: [Project 1-1160] Copying file C:/Users/fraj/OneDrive/Desktop/PFE/vivado/uart_AXI_Timer_Interrupts/uart_AXI_Timer_Interrupts.runs/synth_1/system_wrapper.dcp to C:/Users/fraj/OneDrive/Desktop/PFE/vivado/uart_AXI_Timer_Interrupts/uart_AXI_Timer_Interrupts.srcs/utils_1/imports/synth_1 and adding it to utils fileset
+launch_runs impl_1 -to_step write_bitstream -jobs 4
+[Mon May 11 14:48:48 2026] Launched synth_1...
+Run output will be captured here: C:/Users/fraj/OneDrive/Desktop/PFE/vivado/uart_AXI_Timer_Interrupts/uart_AXI_Timer_Interrupts.runs/synth_1/runme.log
+[Mon May 11 14:48:48 2026] Launched impl_1...
+Run output will be captured here: C:/Users/fraj/OneDrive/Desktop/PFE/vivado/uart_AXI_Timer_Interrupts/uart_AXI_Timer_Interrupts.runs/impl_1/runme.log
+open_run impl_1
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.799 . Memory (MB): peak = 3880.781 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 1381 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 1 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2024.2
+INFO: [Project 1-570] Preparing netlist for logic optimization
+Read ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.144 . Memory (MB): peak = 3880.781 ; gain = 0.000
+INFO: [Timing 38-478] Restoring timing data from binary archive.
+INFO: [Timing 38-479] Binary timing data restore complete.
+INFO: [Project 1-856] Restoring constraints from binary archive.
+INFO: [Project 1-853] Binary constraint restore complete.
+INFO: [Designutils 20-5722] Start Reading Physical Databases.
+Reading placement.
+Read Netlist Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.034 . Memory (MB): peak = 3967.574 ; gain = 0.000
+Reading placer database...
+Read Device Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.011 . Memory (MB): peak = 3967.574 ; gain = 0.000
+Read PlaceDB: Time (s): cpu = 00:00:01 ; elapsed = 00:00:01 . Memory (MB): peak = 3967.574 ; gain = 0.000
+Read PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3967.574 ; gain = 0.000
+Reading routing.
+Read RouteStorage: Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.618 . Memory (MB): peak = 3982.512 ; gain = 14.938
+Read Physdb Files: Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 3982.512 ; gain = 14.938
+Restored from archive | CPU: 2.000000 secs | Memory: 0.000000 MB |
+Finished XDEF File Restore: Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 3982.512 ; gain = 14.938
+Generating merged BMM file for the design top 'system_wrapper'...
+INFO: [Memdata 28-144] Successfully populated the BRAM INIT strings from the following elf files: c:/Users/fraj/OneDrive/Desktop/PFE/vivado/uart_AXI_Timer_Interrupts/uart_AXI_Timer_Interrupts.gen/sources_1/bd/system/ip/system_microblaze_0_1/data/mb_bootloop_le.elf 
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.019 . Memory (MB): peak = 3982.512 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 372 instances were transformed.
+  IOBUFDS_INTERMDISABLE => IOBUFDS_INTERMDISABLE (IBUFDS_INTERMDISABLE_INT(x2), INV, OBUFTDS(x2)): 2 instances
+  IOBUF_INTERMDISABLE => IOBUF_INTERMDISABLE (IBUF_INTERMDISABLE, OBUFT): 16 instances
+  LUT6_2 => LUT6_2 (LUT5, LUT6): 79 instances
+  OBUFDS => OBUFDS_DUAL_BUF (INV, OBUFDS(x2)): 1 instance 
+  RAM16X1D => RAM32X1D (RAMD32(x2)): 32 instances
+  RAM32M => RAM32M (RAMD32(x6), RAMS32(x2)): 228 instances
+  RAM32X1D => RAM32X1D (RAMD32(x2)): 4 instances
+  SRLC16E => SRL16E: 4 instances
+  SRLC32E => SRL16E: 6 instances
+
+open_run: Time (s): cpu = 00:00:20 ; elapsed = 00:00:16 . Memory (MB): peak = 4047.297 ; gain = 166.516
+open_report: Time (s): cpu = 00:00:18 ; elapsed = 00:00:12 . Memory (MB): peak = 4327.324 ; gain = 265.469
+WARNING: [Timing 38-436] There are set_bus_skew constraint(s) in this design. Please run report_bus_skew to ensure that bus skew requirements are met.
+write_hw_platform -fixed -include_bit -force -file C:/Users/fraj/OneDrive/Desktop/PFE/vivado/uart_AXI_Timer_Interrupts/system_wrapper.xsa
+INFO: [Project 1-1918] Creating Hardware Platform: C:/Users/fraj/OneDrive/Desktop/PFE/vivado/uart_AXI_Timer_Interrupts/system_wrapper.xsa ...
+WARNING: [Project 1-645] Board images not set in Hardware Platform.
+INFO: [Project 1-1943] The Hardware Platform can be used for Hardware
+INFO: [Project 1-1941] Successfully created Hardware Platform: C:/Users/fraj/OneDrive/Desktop/PFE/vivado/uart_AXI_Timer_Interrupts/system_wrapper.xsa
+INFO: [Vivado 12-8231] Launching Vitis
+INFO: [Vivado 12-417] Running vitis
+INFO: [Vivado 12-8232] Vitis launch initiated. Please check console for any further messages.
+reset_target all [get_files  C:/Users/fraj/OneDrive/Desktop/PFE/vivado/uart_AXI_Timer_Interrupts/uart_AXI_Timer_Interrupts.srcs/sources_1/bd/system/system.bd]
+reset_target: Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 5910.375 ; gain = 14.086
+export_ip_user_files -of_objects  [get_files  C:/Users/fraj/OneDrive/Desktop/PFE/vivado/uart_AXI_Timer_Interrupts/uart_AXI_Timer_Interrupts.srcs/sources_1/bd/system/system.bd] -sync -no_script -force -quiet
+delete_ip_run [get_files -of_objects [get_fileset sources_1] C:/Users/fraj/OneDrive/Desktop/PFE/vivado/uart_AXI_Timer_Interrupts/uart_AXI_Timer_Interrupts.srcs/sources_1/bd/system/system.bd]
+WARNING: [Vivado 12-1017] Problems encountered:
+1. Failed to delete one or more files in run directory C:/Users/fraj/OneDrive/Desktop/PFE/vivado/uart_AXI_Timer_Interrupts/uart_AXI_Timer_Interrupts.runs/system_mig_7series_0_0_synth_1
+
+delete_ip_run: Time (s): cpu = 00:00:49 ; elapsed = 00:00:43 . Memory (MB): peak = 5913.551 ; gain = 3.176
+exit
+INFO: [Common 17-206] Exiting Vivado at Mon May 11 15:18:52 2026...
