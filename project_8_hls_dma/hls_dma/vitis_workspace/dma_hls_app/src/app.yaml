@@ -1,0 +1,4 @@
+domain_path: C:\project_test_vivado\projet_hls_dma\hls_dma\vitis_workspace\platform\export\platform\sw\standalone_microblaze_0
+app_src_dir: C:\Users\fraj\Vitis\2024.2\data\embeddedsw\lib\sw_apps\empty_application
+template: empty_application
+lang: c

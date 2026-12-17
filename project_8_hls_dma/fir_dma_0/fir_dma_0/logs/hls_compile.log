@@ -1,0 +1,108 @@
+  **** HLS Build v2024.2 5238294
+INFO: [HLS 200-2005] Using work_dir C:/project_test_vivado/projet_hls_dma/fir_dma_0/fir_dma_0 
+INFO: [HLS 200-1505] Using default flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2024.2%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+INFO: [HLS 200-1465] Applying ini 'syn.file=fir.h' from C:/project_test_vivado/projet_hls_dma/fir_dma_0/hls_config.cfg(8)
+INFO: [HLS 200-10] Adding design file 'C:/project_test_vivado/projet_hls_dma/fir_dma_0/fir.h' to the project
+INFO: [HLS 200-1465] Applying ini 'syn.file=fir.cpp' from C:/project_test_vivado/projet_hls_dma/fir_dma_0/hls_config.cfg(9)
+INFO: [HLS 200-10] Adding design file 'C:/project_test_vivado/projet_hls_dma/fir_dma_0/fir.cpp' to the project
+INFO: [HLS 200-1465] Applying ini 'syn.top=fir_filter' from C:/project_test_vivado/projet_hls_dma/fir_dma_0/hls_config.cfg(10)
+INFO: [HLS 200-1465] Applying ini 'flow_target=vivado' from C:/project_test_vivado/projet_hls_dma/fir_dma_0/hls_config.cfg(4)
+INFO: [HLS 200-1505] Using flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2024.2%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+INFO: [HLS 200-1465] Applying ini 'part=xc7a35ticsg324-1L' from C:/project_test_vivado/projet_hls_dma/fir_dma_0/hls_config.cfg(1)
+INFO: [HLS 200-1611] Setting target device to 'xc7a35ti-csg324-1L'
+INFO: [HLS 200-1465] Applying ini 'clock=100mhz' from C:/project_test_vivado/projet_hls_dma/fir_dma_0/hls_config.cfg(7)
+INFO: [SYN 201-201] Setting up clock 'default' with a period of 10ns.
+INFO: [HLS 200-1465] Applying ini 'package.output.format=ip_catalog' from C:/project_test_vivado/projet_hls_dma/fir_dma_0/hls_config.cfg(5)
+INFO: [HLS 200-111] Finished File checks and directory preparation: CPU user time: 4 seconds. CPU system time: 2 seconds. Elapsed time: 5.462 seconds; current allocated memory: 262.660 MB.
+INFO: [HLS 200-10] Analyzing design file 'fir.cpp' ... 
+INFO: [HLS 200-111] Finished Source Code Analysis and Preprocessing: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 7.48 seconds; current allocated memory: 265.715 MB.
+INFO: [HLS 200-777] Using interface defaults for 'Vivado' flow target.
+INFO: [HLS 200-1995] There were 7,033 instructions in the design after the 'Compile/Link' phase of compilation. See the Design Size Report for more details: C:/project_test_vivado/projet_hls_dma/fir_dma_0/fir_dma_0/hls/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 597 instructions in the design after the 'Unroll/Inline (step 1)' phase of compilation. See the Design Size Report for more details: C:/project_test_vivado/projet_hls_dma/fir_dma_0/fir_dma_0/hls/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 131 instructions in the design after the 'Unroll/Inline (step 2)' phase of compilation. See the Design Size Report for more details: C:/project_test_vivado/projet_hls_dma/fir_dma_0/fir_dma_0/hls/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 131 instructions in the design after the 'Unroll/Inline (step 3)' phase of compilation. See the Design Size Report for more details: C:/project_test_vivado/projet_hls_dma/fir_dma_0/fir_dma_0/hls/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 131 instructions in the design after the 'Unroll/Inline (step 4)' phase of compilation. See the Design Size Report for more details: C:/project_test_vivado/projet_hls_dma/fir_dma_0/fir_dma_0/hls/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 129 instructions in the design after the 'Array/Struct (step 1)' phase of compilation. See the Design Size Report for more details: C:/project_test_vivado/projet_hls_dma/fir_dma_0/fir_dma_0/hls/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 129 instructions in the design after the 'Array/Struct (step 2)' phase of compilation. See the Design Size Report for more details: C:/project_test_vivado/projet_hls_dma/fir_dma_0/fir_dma_0/hls/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 129 instructions in the design after the 'Array/Struct (step 3)' phase of compilation. See the Design Size Report for more details: C:/project_test_vivado/projet_hls_dma/fir_dma_0/fir_dma_0/hls/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 129 instructions in the design after the 'Array/Struct (step 4)' phase of compilation. See the Design Size Report for more details: C:/project_test_vivado/projet_hls_dma/fir_dma_0/fir_dma_0/hls/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 169 instructions in the design after the 'Array/Struct (step 5)' phase of compilation. See the Design Size Report for more details: C:/project_test_vivado/projet_hls_dma/fir_dma_0/fir_dma_0/hls/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 173 instructions in the design after the 'Performance (step 1)' phase of compilation. See the Design Size Report for more details: C:/project_test_vivado/projet_hls_dma/fir_dma_0/fir_dma_0/hls/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 169 instructions in the design after the 'Performance (step 2)' phase of compilation. See the Design Size Report for more details: C:/project_test_vivado/projet_hls_dma/fir_dma_0/fir_dma_0/hls/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 131 instructions in the design after the 'Performance (step 3)' phase of compilation. See the Design Size Report for more details: C:/project_test_vivado/projet_hls_dma/fir_dma_0/fir_dma_0/hls/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 131 instructions in the design after the 'Performance (step 4)' phase of compilation. See the Design Size Report for more details: C:/project_test_vivado/projet_hls_dma/fir_dma_0/fir_dma_0/hls/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 115 instructions in the design after the 'HW Transforms (step 1)' phase of compilation. See the Design Size Report for more details: C:/project_test_vivado/projet_hls_dma/fir_dma_0/fir_dma_0/hls/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 112 instructions in the design after the 'HW Transforms (step 2)' phase of compilation. See the Design Size Report for more details: C:/project_test_vivado/projet_hls_dma/fir_dma_0/fir_dma_0/hls/syn/report/csynth_design_size.rpt
+INFO: [HLS 214-186] Unrolling loop 'MAC_LOOP' (fir.cpp:30:15) in function 'fir_filter' completely with a factor of 16 (fir.cpp:3:0)
+INFO: [HLS 214-186] Unrolling loop 'SHIFT_LOOP' (fir.cpp:22:17) in function 'fir_filter' completely with a factor of 15 (fir.cpp:3:0)
+INFO: [HLS 214-248] Applying array_partition to '_ZZ10fir_filterRN3hls6streamINS_4axisI6ap_intILi32EELm0ELm0ELm0ELh56ELb0EEELi0EEES6_E9shift_reg': Complete partitioning on dimension 1. (fir.cpp:8:0)
+INFO: [HLS 200-111] Finished Compiling Optimization and Transform: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 11.248 seconds; current allocated memory: 267.582 MB.
+INFO: [HLS 200-111] Finished Checking Pragmas: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.01 seconds; current allocated memory: 267.586 MB.
+INFO: [HLS 200-10] Starting code transformations ...
+INFO: [HLS 200-111] Finished Standard Transforms: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.15 seconds; current allocated memory: 271.238 MB.
+INFO: [HLS 200-10] Checking synthesizability ...
+INFO: [HLS 200-111] Finished Checking Synthesizability: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.062 seconds; current allocated memory: 272.598 MB.
+INFO: [XFORM 203-11] Balancing expressions in function 'fir_filter' (fir.cpp:3:1)...9 expression(s) balanced.
+INFO: [HLS 200-111] Finished Loop, function and other optimizations: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.092 seconds; current allocated memory: 293.445 MB.
+INFO: [HLS 200-111] Finished Architecture Synthesis: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.078 seconds; current allocated memory: 293.457 MB.
+INFO: [HLS 200-10] Starting hardware synthesis ...
+INFO: [HLS 200-10] Synthesizing 'fir_filter' ...
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'fir_filter' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln32_2) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln32_1) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln32) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=tmp7) to 3 in order to utilize available DSP registers.
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.496 seconds; current allocated memory: 293.457 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.125 seconds; current allocated memory: 293.457 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'fir_filter' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+WARNING: [RTGEN 206-101] Design contains AXI ports. Reset is fixed to synchronous and active low.
+INFO: [RTGEN 206-500] Setting interface mode on port 'fir_filter/in_stream_V_data_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on port 'fir_filter/in_stream_V_keep_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on port 'fir_filter/in_stream_V_strb_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on port 'fir_filter/in_stream_V_last_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on port 'fir_filter/out_stream_V_data_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on port 'fir_filter/out_stream_V_keep_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on port 'fir_filter/out_stream_V_strb_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on port 'fir_filter/out_stream_V_last_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on function 'fir_filter' to 'ap_ctrl_none'.
+WARNING: [RTGEN 206-101] Register 'p_ZZ10fir_filterRN3hls6streamINS_4axisI6ap_intILi32EELm0ELm0ELm0ELh56ELb0EEELi0EE' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ10fir_filterRN3hls6streamINS_4axisI6ap_intILi32EELm0ELm0ELm0ELh56ELb0EEELi0EE_1' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ10fir_filterRN3hls6streamINS_4axisI6ap_intILi32EELm0ELm0ELm0ELh56ELb0EEELi0EE_2' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ10fir_filterRN3hls6streamINS_4axisI6ap_intILi32EELm0ELm0ELm0ELh56ELb0EEELi0EE_3' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ10fir_filterRN3hls6streamINS_4axisI6ap_intILi32EELm0ELm0ELm0ELh56ELb0EEELi0EE_4' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'fir_filter_stream_stream_axis_0_shift_reg' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'fir_filter_stream_stream_axis_0_shift_reg_1' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'fir_filter_stream_stream_axis_0_shift_reg_2' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'fir_filter_stream_stream_axis_0_shift_reg_3' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'fir_filter_stream_stream_axis_0_shift_reg_4' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'fir_filter_stream_stream_axis_0_shift_reg_5' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'fir_filter_stream_stream_axis_0_shift_reg_6' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'fir_filter_stream_stream_axis_0_shift_reg_7' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'fir_filter_stream_stream_axis_0_shift_reg_8' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'fir_filter_stream_stream_axis_0_shift_reg_9' is power-on initialization.
+INFO: [RTGEN 206-100] Generating core module 'am_addmul_16s_16s_7ns_25_4_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'ama_addmuladd_16s_16s_7ns_21s_25_4_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'ama_addmuladd_16s_16s_7ns_25s_25_4_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'ama_addmuladd_17s_17s_8ns_25s_26_4_1': 1 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'fir_filter'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 1 seconds. CPU system time: 0 seconds. Elapsed time: 1.289 seconds; current allocated memory: 293.773 MB.
+INFO: [HLS 200-111] Finished Generating all RTL models: CPU user time: 0 seconds. CPU system time: 1 seconds. Elapsed time: 0.771 seconds; current allocated memory: 297.973 MB.
+INFO: [HLS 200-111] Finished Updating report files: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.715 seconds; current allocated memory: 299.992 MB.
+INFO: [VHDL 208-304] Generating VHDL RTL for fir_filter.
+INFO: [VLOG 209-307] Generating Verilog RTL for fir_filter.
+INFO: [HLS 200-789] **** Estimated Fmax: 151.60 MHz
+INFO: [HLS 200-112] Total CPU user time: 5 seconds. Total CPU system time: 3 seconds. Total elapsed time: 28.095 seconds; peak allocated memory: 300.254 MB.
+INFO: [v++ 60-791] Total elapsed time: 0h 0m 34s

@@ -1,0 +1,3 @@
+relativeroot=C:/project_test_vivado/projet_hls_dma/fir_filter
+original_argv=--mode hls --package --config C:\project_test_vivado\projet_hls_dma\fir_filter\hls_config.cfg --work_dir fir_filtre 
+

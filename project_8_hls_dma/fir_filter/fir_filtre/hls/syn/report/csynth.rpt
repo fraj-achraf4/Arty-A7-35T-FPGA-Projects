@@ -1,0 +1,126 @@
+
+
+================================================================
+== Synthesis Summary Report of 'fir_filter'
+================================================================
++ General Information: 
+    * Date:           Wed May 13 11:24:42 2026
+    * Version:        2024.2 (Build 5238294 on Nov  8 2024)
+    * Project:        fir_filtre
+    * Solution:       hls (Vivado IP Flow Target)
+    * Product family: artix7
+    * Target device:  xc7a35ti-csg324-1L
+    
+
++ Performance & Resource Estimates: 
+    
+    PS: '+' for module; 'o' for loop; '*' for dataflow
+    +--------------+------+------+---------+--------+----------+---------+------+----------+------+--------+-----------+----------+-----+
+    |    Modules   | Issue|      | Latency | Latency| Iteration|         | Trip |          |      |        |           |          |     |
+    |    & Loops   | Type | Slack| (cycles)|  (ns)  |  Latency | Interval| Count| Pipelined| BRAM |   DSP  |     FF    |    LUT   | URAM|
+    +--------------+------+------+---------+--------+----------+---------+------+----------+------+--------+-----------+----------+-----+
+    |+ fir_filter  |     -|  0.21|        6|  60.000|         -|        7|     -|        no|     -|  4 (4%)|  204 (~0%)|  399 (1%)|    -|
+    +--------------+------+------+---------+--------+----------+---------+------+----------+------+--------+-----------+----------+-----+
+
+
+================================================================
+== HW Interfaces
+================================================================
+* AXIS
++------------+-----------+---------------+-------+-------+-------+--------+-------+--------+
+| Interface  | Direction | Register Mode | TDATA | TKEEP | TLAST | TREADY | TSTRB | TVALID |
++------------+-----------+---------------+-------+-------+-------+--------+-------+--------+
+| in_stream  | in        | both          | 32    | 4     | 1     | 1      | 4     | 1      |
+| out_stream | out       | both          | 32    | 4     | 1     | 1      | 4     | 1      |
++------------+-----------+---------------+-------+-------+-------+--------+-------+--------+
+
+* TOP LEVEL CONTROL
++-----------+--------------+----------+
+| Interface | Type         | Ports    |
++-----------+--------------+----------+
+| ap_clk    | clock        | ap_clk   |
+| ap_rst_n  | reset        | ap_rst_n |
+| ap_ctrl   | ap_ctrl_none |          |
++-----------+--------------+----------+
+
+
+================================================================
+== SW I/O Information
+================================================================
+* Top Function Arguments
++------------+-----------+--------------------------------------------------------+
+| Argument   | Direction | Datatype                                               |
++------------+-----------+--------------------------------------------------------+
+| in_stream  | in        | stream<hls::axis<ap_int<32>, 0, 0, 0, '8', false>, 0>& |
+| out_stream | out       | stream<hls::axis<ap_int<32>, 0, 0, 0, '8', false>, 0>& |
++------------+-----------+--------------------------------------------------------+
+
+* SW-to-HW Mapping
++------------+--------------+-----------+
+| Argument   | HW Interface | HW Type   |
++------------+--------------+-----------+
+| in_stream  | in_stream    | interface |
+| out_stream | out_stream   | interface |
++------------+--------------+-----------+
+
+
+================================================================
+== Bind Op Report
+================================================================
++-------------------------------------------+-----+--------+--------------+--------+-----------+---------+
+| Name                                      | DSP | Pragma | Variable     | Op     | Impl      | Latency |
++-------------------------------------------+-----+--------+--------------+--------+-----------+---------+
+| + fir_filter                              | 4   |        |              |        |           |         |
+|   tmp16_fu_228_p2                         |     |        | tmp16        | add    | fabric    | 0       |
+|   tmp17_fu_238_p2                         |     |        | tmp17        | add    | fabric    | 0       |
+|   am_addmul_17s_17s_8ns_26_4_1_U1         | 1   |        | tmp2         | add    | dsp_slice | 3       |
+|   am_addmul_17s_17s_8ns_26_4_1_U1         | 1   |        | tmp2_cast    | sext   | dsp_slice | 3       |
+|   am_addmul_17s_17s_8ns_26_4_1_U1         | 1   |        | tmp3         | mul    | dsp_slice | 3       |
+|   ama_addmuladd_16s_16s_7ns_26s_26_4_1_U3 | 1   |        | tmp4         | add    | dsp_slice | 3       |
+|   ama_addmuladd_16s_16s_7ns_26s_26_4_1_U3 | 1   |        | tmp4_cast    | sext   | dsp_slice | 3       |
+|   ama_addmuladd_16s_16s_7ns_26s_26_4_1_U3 | 1   |        | tmp5         | mul    | dsp_slice | 3       |
+|   ama_addmuladd_16s_16s_7ns_26s_26_4_1_U3 | 1   |        | tmp5_cast    | sext   | dsp_slice | 3       |
+|   ama_addmuladd_16s_16s_7ns_23s_25_4_1_U2 | 1   |        | tmp6         | add    | dsp_slice | 3       |
+|   ama_addmuladd_16s_16s_7ns_23s_25_4_1_U2 | 1   |        | tmp6_cast    | sext   | dsp_slice | 3       |
+|   ama_addmuladd_16s_16s_7ns_23s_25_4_1_U2 | 1   |        | tmp7         | mul    | dsp_slice | 3       |
+|   ama_addmuladd_16s_16s_7ns_25s_25_4_1_U4 | 1   |        | tmp8         | add    | dsp_slice | 3       |
+|   ama_addmuladd_16s_16s_7ns_25s_25_4_1_U4 | 1   |        | tmp8_cast    | sext   | dsp_slice | 3       |
+|   ama_addmuladd_16s_16s_7ns_25s_25_4_1_U4 | 1   |        | tmp9         | mul    | dsp_slice | 3       |
+|   tmp10_fu_370_p2                         |     |        | tmp10        | add    | fabric    | 0       |
+|   tmp11_fu_400_p2                         |     |        | tmp11        | add    | fabric    | 0       |
+|   tmp12_fu_410_p2                         |     |        | tmp12        | add    | fabric    | 0       |
+|   add_ln32_fu_477_p2                      |     |        | add_ln32     | add    | fabric    | 0       |
+|   tmp14_fu_449_p2                         |     |        | tmp14        | add    | fabric    | 0       |
+|   ama_addmuladd_16s_16s_7ns_23s_25_4_1_U2 | 1   |        | add_ln34     | add    | dsp_slice | 3       |
+|   ama_addmuladd_16s_16s_7ns_25s_25_4_1_U4 | 1   |        | add_ln34_1   | add    | dsp_slice | 3       |
+|   ama_addmuladd_16s_16s_7ns_26s_26_4_1_U3 | 1   |        | add_ln34_2   | add    | dsp_slice | 3       |
+|   add_ln34_4_fu_520_p2                    |     |        | add_ln34_4   | add    | fabric    | 0       |
+|   acc_fu_531_p2                           |     |        | acc          | add    | fabric    | 0       |
+|   icmp_ln39_fu_559_p2                     |     |        | icmp_ln39    | setne  | auto      | 0       |
+|   add_ln39_fu_565_p2                      |     |        | add_ln39     | add    | fabric    | 0       |
+|   select_ln39_fu_571_p3                   |     |        | select_ln39  | select | auto_sel  | 0       |
+|   out_pkt_data_fu_579_p3                  |     |        | out_pkt_data | select | auto_sel  | 0       |
++-------------------------------------------+-----+--------+--------------+--------+-----------+---------+
+
+
+================================================================
+== Storage Report
+================================================================
+  No bind storage info in design
+
+================================================================
+== Pragma Report
+================================================================
+* Valid Pragma Syntax
++-----------------+-----------------------------+-------------------------------------+
+| Type            | Options                     | Location                            |
++-----------------+-----------------------------+-------------------------------------+
+| interface       | axis port=in_stream         | fir.cpp:5 in fir_filter, in_stream  |
+| interface       | axis port=out_stream        | fir.cpp:6 in fir_filter, out_stream |
+| interface       | ap_ctrl_none port=return    | fir.cpp:10 in fir_filter, return    |
+| array_partition | variable=shift_reg complete | fir.cpp:16 in fir_filter, shift_reg |
+| array_partition | variable=c complete         | fir.cpp:17 in fir_filter, c         |
+| unroll          |                             | fir.cpp:28 in fir_filter            |
++-----------------+-----------------------------+-------------------------------------+
+
+
