@@ -1,0 +1,18 @@
+{
+  "0": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "fir.cpp",
+    "fileloc": 3,
+    "instructions": 88,
+    "loads": {
+      "G": 15
+    },
+    "name": "fir_filter",
+    "stores": {
+      "G": 16,
+      "T": 1
+    },
+    "total_instructions": 88
+  }
+}

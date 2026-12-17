@@ -1,0 +1,36 @@
+<xilinx:hls_fe_msgs>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="directive:1:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="directive" ARG_PragmaFunction="fir_filter" ARG_PragmaIsValid="1" ARG_PragmaOptions="name=fir_filter" ARG_PragmaType="top" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="fir.cpp:5:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="fir_filter" ARG_PragmaIsValid="1" ARG_PragmaOptions="s_axilite port=x bundle=CTRL" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="fir.cpp:6:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="fir_filter" ARG_PragmaIsValid="1" ARG_PragmaOptions="s_axilite port=y bundle=CTRL" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="fir.cpp:7:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="fir_filter" ARG_PragmaIsValid="1" ARG_PragmaOptions="s_axilite port=return bundle=CTRL" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="fir.cpp:10:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="fir_filter" ARG_PragmaIsValid="1" ARG_PragmaOptions="II=1" ARG_PragmaType="pipeline" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="fir.cpp:19:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="fir_filter" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable=shift_reg cyclic factor=4 dim=1" ARG_PragmaType="array_partition" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="fir.cpp:20:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="fir_filter" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable=c cyclic factor=4 dim=1" ARG_PragmaType="array_partition" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="fir.cpp:27:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="fir_filter" ARG_PragmaIsValid="1" ARG_PragmaOptions="factor=4" ARG_PragmaType="unroll" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-291" msg_severity="INFO" msg_loc="fir.cpp:25:15" msg_body="Loop 'MAC_LOOP' is marked as complete unroll implied by the pipeline pragma">
+        <args LoopName="MAC_LOOP"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-186" msg_severity="INFO" msg_loc="fir.cpp:3:0" msg_body="Unrolling loop 'MAC_LOOP' (fir.cpp:25:15) in function 'fir_filter' completely with a factor of 16">
+        <args Factor="16" LoopLoc="fir.cpp:25:15" LoopName="MAC_LOOP"/>
+    </msg>
+    <msg msg_groups="PRAGMA_MISC" msg_id="214-248" msg_severity="INFO" msg_loc="fir.cpp:12:0" msg_body="Applying array_partition to '_ZZ10fir_filter8ap_fixedILi16ELi6EL9ap_q_mode5EL9ap_o_mode3ELi0EEPS2_E9shift_reg': Cyclic partitioning with factor 4 on dimension 1.">
+        <args Dim="1" Factor="4" Mode="Cyclic" UOName="_ZZ10fir_filter8ap_fixedILi16ELi6EL9ap_q_mode5EL9ap_o_mode3ELi0EEPS2_E9shift_reg"/>
+    </msg>
+</xilinx:hls_fe_msgs>
+

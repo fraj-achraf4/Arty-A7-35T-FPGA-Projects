@@ -1,0 +1,143 @@
+
+
+================================================================
+== Synthesis Summary Report of 'fir_filter'
+================================================================
++ General Information: 
+    * Date:           Wed May 13 11:33:16 2026
+    * Version:        2024.2 (Build 5238294 on Nov  8 2024)
+    * Project:        fir_hls
+    * Solution:       hls (Vivado IP Flow Target)
+    * Product family: artix7
+    * Target device:  xc7a35ti-csg324-1L
+    
+
++ Performance & Resource Estimates: 
+    
+    PS: '+' for module; 'o' for loop; '*' for dataflow
+    +--------------+------+------+---------+--------+----------+---------+------+----------+------+--------+----------+----------+-----+
+    |    Modules   | Issue|      | Latency | Latency| Iteration|         | Trip |          |      |        |          |          |     |
+    |    & Loops   | Type | Slack| (cycles)|  (ns)  |  Latency | Interval| Count| Pipelined| BRAM |   DSP  |    FF    |    LUT   | URAM|
+    +--------------+------+------+---------+--------+----------+---------+------+----------+------+--------+----------+----------+-----+
+    |+ fir_filter  |     -|  0.70|        5|  50.000|         -|        1|     -|       yes|     -|  4 (4%)|  596 (1%)|  428 (2%)|    -|
+    +--------------+------+------+---------+--------+----------+---------+------+----------+------+--------+----------+----------+-----+
+
+
+================================================================
+== HW Interfaces
+================================================================
+* S_AXILITE Interfaces
++------------+------------+---------------+--------+----------+
+| Interface  | Data Width | Address Width | Offset | Register |
++------------+------------+---------------+--------+----------+
+| s_axi_CTRL | 32         | 5             | 16     | 0        |
++------------+------------+---------------+--------+----------+
+
+* S_AXILITE Registers
++------------+----------+--------+-------+--------+----------------------------------+----------------------------------------------------------------------+
+| Interface  | Register | Offset | Width | Access | Description                      | Bit Fields                                                           |
++------------+----------+--------+-------+--------+----------------------------------+----------------------------------------------------------------------+
+| s_axi_CTRL | CTRL     | 0x00   | 32    | RW     | Control signals                  | 0=AP_START 1=AP_DONE 2=AP_IDLE 3=AP_READY 7=AUTO_RESTART 9=INTERRUPT |
+| s_axi_CTRL | GIER     | 0x04   | 32    | RW     | Global Interrupt Enable Register | 0=Enable                                                             |
+| s_axi_CTRL | IP_IER   | 0x08   | 32    | RW     | IP Interrupt Enable Register     | 0=CHAN0_INT_EN 1=CHAN1_INT_EN                                        |
+| s_axi_CTRL | IP_ISR   | 0x0c   | 32    | RW     | IP Interrupt Status Register     | 0=CHAN0_INT_ST 1=CHAN1_INT_ST                                        |
+| s_axi_CTRL | x        | 0x10   | 32    | W      | Data signal of x                 |                                                                      |
+| s_axi_CTRL | y        | 0x18   | 32    | R      | Data signal of y                 |                                                                      |
+| s_axi_CTRL | y_ctrl   | 0x1c   | 32    | R      | Control signal of y              | 0=y_ap_vld                                                           |
++------------+----------+--------+-------+--------+----------------------------------+----------------------------------------------------------------------+
+
+* TOP LEVEL CONTROL
++-----------+------------+-----------+
+| Interface | Type       | Ports     |
++-----------+------------+-----------+
+| ap_clk    | clock      | ap_clk    |
+| ap_rst_n  | reset      | ap_rst_n  |
+| interrupt | interrupt  | interrupt |
+| ap_ctrl   | ap_ctrl_hs |           |
++-----------+------------+-----------+
+
+
+================================================================
+== SW I/O Information
+================================================================
+* Top Function Arguments
++----------+-----------+--------------------------------------+
+| Argument | Direction | Datatype                             |
++----------+-----------+--------------------------------------+
+| x        | in        | ap_fixed<16, 6, AP_TRN, AP_WRAP, 0>  |
+| y        | out       | ap_fixed<16, 6, AP_TRN, AP_WRAP, 0>* |
++----------+-----------+--------------------------------------+
+
+* SW-to-HW Mapping
++----------+--------------+----------+----------------------------------+
+| Argument | HW Interface | HW Type  | HW Info                          |
++----------+--------------+----------+----------------------------------+
+| x        | s_axi_CTRL   | register | name=x offset=0x10 range=32      |
+| y        | s_axi_CTRL   | register | name=y offset=0x18 range=32      |
+| y        | s_axi_CTRL   | register | name=y_ctrl offset=0x1c range=32 |
++----------+--------------+----------+----------------------------------+
+
+
+================================================================
+== Bind Op Report
+================================================================
++-------------------------------------------+-----+--------+------------+------+-----------+---------+
+| Name                                      | DSP | Pragma | Variable   | Op   | Impl      | Latency |
++-------------------------------------------+-----+--------+------------+------+-----------+---------+
+| + fir_filter                              | 4   |        |            |      |           |         |
+|   tmp16_fu_321_p2                         |     |        | tmp16      | add  | fabric    | 0       |
+|   tmp17_fu_327_p2                         |     |        | tmp17      | add  | fabric    | 0       |
+|   ama_addmuladd_17s_17s_8ns_25s_26_4_1_U3 | 1   |        | tmp2       | add  | dsp_slice | 3       |
+|   ama_addmuladd_17s_17s_8ns_25s_26_4_1_U3 | 1   |        | tmp2_cast  | sext | dsp_slice | 3       |
+|   ama_addmuladd_17s_17s_8ns_25s_26_4_1_U3 | 1   |        | tmp3       | mul  | dsp_slice | 3       |
+|   ama_addmuladd_16s_16s_7ns_21s_25_4_1_U1 | 1   |        | tmp4       | add  | dsp_slice | 3       |
+|   ama_addmuladd_16s_16s_7ns_21s_25_4_1_U1 | 1   |        | tmp4_cast  | sext | dsp_slice | 3       |
+|   ama_addmuladd_16s_16s_7ns_21s_25_4_1_U1 | 1   |        | tmp5       | mul  | dsp_slice | 3       |
+|   am_addmul_16s_16s_7ns_25_4_1_U2         | 1   |        | tmp6       | add  | dsp_slice | 3       |
+|   am_addmul_16s_16s_7ns_25_4_1_U2         | 1   |        | tmp6_cast  | sext | dsp_slice | 3       |
+|   am_addmul_16s_16s_7ns_25_4_1_U2         | 1   |        | tmp7       | mul  | dsp_slice | 3       |
+|   ama_addmuladd_16s_16s_7ns_25s_25_4_1_U4 | 1   |        | tmp8       | add  | dsp_slice | 3       |
+|   ama_addmuladd_16s_16s_7ns_25s_25_4_1_U4 | 1   |        | tmp8_cast  | sext | dsp_slice | 3       |
+|   ama_addmuladd_16s_16s_7ns_25s_25_4_1_U4 | 1   |        | tmp9       | mul  | dsp_slice | 3       |
+|   tmp10_fu_333_p2                         |     |        | tmp10      | add  | fabric    | 0       |
+|   tmp11_fu_385_p2                         |     |        | tmp11      | add  | fabric    | 0       |
+|   tmp12_fu_339_p2                         |     |        | tmp12      | add  | fabric    | 0       |
+|   tmp14_fu_345_p2                         |     |        | tmp14      | add  | fabric    | 0       |
+|   tmp15_fu_447_p2                         |     |        | tmp15      | add  | fabric    | 0       |
+|   ama_addmuladd_16s_16s_7ns_21s_25_4_1_U1 | 1   |        | add_ln34   | add  | dsp_slice | 3       |
+|   ama_addmuladd_17s_17s_8ns_25s_26_4_1_U3 | 1   |        | add_ln34_1 | add  | dsp_slice | 3       |
+|   ama_addmuladd_16s_16s_7ns_25s_25_4_1_U4 | 1   |        | add_ln34_2 | add  | dsp_slice | 3       |
+|   add_ln34_4_fu_463_p2                    |     |        | add_ln34_4 | add  | fabric    | 0       |
+|   acc_fu_471_p2                           |     |        | acc        | add  | fabric    | 0       |
++-------------------------------------------+-----+--------+------------+------+-----------+---------+
+
+
+================================================================
+== Storage Report
+================================================================
++----------------+-----------+-----------+------+------+--------+----------+------+---------+------------------+
+| Name           | Usage     | Type      | BRAM | URAM | Pragma | Variable | Impl | Latency | Bitwidth, Depth, |
+|                |           |           |      |      |        |          |      |         | Banks            |
++----------------+-----------+-----------+------+------+--------+----------+------+---------+------------------+
+| + fir_filter   |           |           | 0    | 0    |        |          |      |         |                  |
+|   CTRL_s_axi_U | interface | s_axilite |      |      |        |          |      |         |                  |
++----------------+-----------+-----------+------+------+--------+----------+------+---------+------------------+
+
+
+================================================================
+== Pragma Report
+================================================================
+* Valid Pragma Syntax
++-----------------+------------------------------------------+-------------------------------------+
+| Type            | Options                                  | Location                            |
++-----------------+------------------------------------------+-------------------------------------+
+| interface       | s_axilite port=x bundle=CTRL             | fir.cpp:5 in fir_filter, x          |
+| interface       | s_axilite port=y bundle=CTRL             | fir.cpp:6 in fir_filter, y          |
+| interface       | s_axilite port=return bundle=CTRL        | fir.cpp:7 in fir_filter, return     |
+| pipeline        | II=1                                     | fir.cpp:10 in fir_filter            |
+| array_partition | variable=shift_reg cyclic factor=4 dim=1 | fir.cpp:19 in fir_filter, shift_reg |
+| array_partition | variable=c cyclic factor=4 dim=1         | fir.cpp:20 in fir_filter, c         |
+| unroll          | factor=4                                 | fir.cpp:27 in fir_filter            |
++-----------------+------------------------------------------+-------------------------------------+
+
+

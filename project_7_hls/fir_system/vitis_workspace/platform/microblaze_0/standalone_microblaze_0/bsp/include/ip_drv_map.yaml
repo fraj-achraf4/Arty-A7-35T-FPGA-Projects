@@ -1,0 +1,9 @@
+axi_uartlite_0:
+- axi_uartlite
+- uartlite
+fir_filter_0:
+- fir_filter
+- fir_filter
+microblaze_0_axi_intc:
+- axi_intc
+- intc
